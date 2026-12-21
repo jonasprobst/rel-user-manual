@@ -1,0 +1,58 @@
+name: Check
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prose:
+    name: Prose (Vale)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: errata-ai/vale-action@v3
+        with:
+          files: '["README.md", "shared", "coughdetector", "dustmonitor", "connect-tool"]'
+          filter_mode: nofilter
+          fail_on_error: true
+
+  links:
+    name: Links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --offline --include-fragments --no-progress
+            --exclude-path templates
+            './**/*.md'
+          fail: true
+
+  quick-start-length:
+    name: Quick Start length
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/check_quick_start.py
+
+  build:
+    name: Build PDFs and website
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup-pandoc
+      - run: python3 scripts/build.py --version "pr-${{ github.event.pull_request.number || 'manual' }}"
+        env:
+          PDF_MAINFONT: DejaVu Sans
+      - uses: actions/upload-artifact@v7
+        with:
+          name: preview
+          path: build/
+          retention-days: 14

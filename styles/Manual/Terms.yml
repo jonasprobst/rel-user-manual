@@ -1,0 +1,17 @@
+extends: substitution
+message: "Use '%s' instead of '%s' (STYLE.md, Terms)."
+level: error
+ignorecase: false
+swap:
+  Coughy: CoughDetector
+  Dusty: DustMonitor
+  '[Cc]ough [Dd]etector': CoughDetector
+  '[Dd]ust [Mm]onitor': DustMonitor
+  'Connect Tool': Connect-Tool
+  '[Cc]lock tool': Connect-Tool
+  'ON button': button
+  '[Mm]ain button': button
+  'BOOT button': BOOT hole
+  '[Rr]eset hole': BOOT hole
+  'session folder': recording folder
+  'SD-card': microSD card
