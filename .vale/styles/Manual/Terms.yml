@@ -1,0 +1,22 @@
+extends: substitution
+message: "Use '%s' instead of '%s' (STYLE.md, Terms)."
+level: error
+ignorecase: false
+swap:
+  Coughy: CoughDetector
+  Dusty: DustMonitor
+  '[Cc]ough [Dd]etector': CoughDetector
+  '[Dd]ust [Mm]onitor': DustMonitor
+  'Connect[- ][Tt]ool': DeviceTool
+  '[Dd]evice [Tt]ool': DeviceTool
+  '[Cc]lock tool': DeviceTool
+  'ON button': button
+  '[Mm]ain button': button
+  'BOOT (?:button|hole)': update button
+  '[Rr]eset hole': update button
+  '[Ss]tatus LED': status light
+  '[Bb]attery LEDs?': battery lights
+  '(?:SD-card|sd card|SD Card)': SD card
+  'UTC clock': device clock
+  '[Uu]nit ID': device ID
+  'session folder': recording folder

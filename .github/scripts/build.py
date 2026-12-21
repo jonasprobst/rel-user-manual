@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""Build the PDFs and the website from the Markdown files.
+
+CI runs this. Writers don't need to. Needs pandoc and, for PDFs, XeLaTeX.
+
+    python3 .github/scripts/build.py [--pdf] [--html] [--version v0.1.0]
+
+With neither --pdf nor --html, builds both. Output goes to build/:
+    build/pdf/<folder>-<document>.pdf
+    build/site/...           one HTML page per Markdown file, index.html at the top
+
+Each folder's README.md sets the manual's chapter order: the numbered list of
+links under the "## User Manual" heading.
+"""
+import argparse
+import os
+import posixpath
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+FOLDERS = ["coughdetector", "dustmonitor", "devicetool"]
+SITE_DIRS = ["shared"] + FOLDERS  # plus the top-level README.md
+SITE_URL = os.environ.get("SITE_URL", "https://jonasprobst.github.io/rel-user-manual/")
+LINK = re.compile(r'(!?)\[([^\]]*)\]\(([^)\s]+)((?:\s+"[^"]*")?)\)')
+SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:", re.I)
+
+
+def read(rel):
+    with open(os.path.join(ROOT, rel), encoding="utf-8") as f:
+        return f.read()
+
+
+def title_of(rel):
+    m = re.search(r"^# (.+)$", read(rel), re.M)
+    return m.group(1).strip() if m else rel
+
+
+def manual_order(folder):
+    """Return the chapter paths (repo-relative) listed under '## User Manual'."""
+    text = read(f"{folder}/README.md")
+    m = re.search(r"^## User Manual\s*$(.*?)(?=^## |\Z)", text, re.M | re.S)
+    if not m:
+        sys.exit(f"{folder}/README.md: no '## User Manual' section")
+    chapters = []
+    for line in m.group(1).splitlines():
+        item = re.match(r"\s*\d+\.\s+\[[^\]]*\]\(([^)]+)\)", line)
+        if item:
+            path = posixpath.normpath(posixpath.join(folder, item.group(1)))
+            if not os.path.isfile(os.path.join(ROOT, path)):
+                sys.exit(f"{folder}/README.md lists {path}, which does not exist")
+            chapters.append(path)
+    if not chapters:
+        sys.exit(f"{folder}/README.md: the User Manual list is empty")
+    return chapters
+
+
+def documents():
+    """Yield (pdf name, title, chapter list, numbered) for every document."""
+    for folder in FOLDERS:
+        name = title_of(f"{folder}/README.md")
+        yield f"{folder}-quick-start", f"{name} Quick Start", [f"{folder}/quick-start.md"], False
+        yield f"{folder}-manual", f"{name} User Manual", manual_order(folder), True
+        if os.path.isfile(os.path.join(ROOT, folder, "data-reference.md")):
+            yield (f"{folder}-data-reference", f"{name} Data & Log Reference",
+                   [f"{folder}/data-reference.md"], False)
+
+
+def anchor(rel):
+    return "ch-" + re.sub(r"[^a-z0-9]+", "-", rel.lower().removesuffix(".md")).strip("-")
+
+
+def html_path(rel):
+    base = rel[:-len("README.md")] + "index.html" if rel.endswith("README.md") else rel[:-3] + ".html"
+    return base
+
+
+def rewrite_for_pdf(rel, text, in_doc):
+    """Make links and images work once chapters from several folders are joined."""
+    here = posixpath.dirname(rel)
+
+    def fix(m):
+        bang, label, target, title = m.groups()
+        if SCHEME.match(target) or target.startswith("#"):
+            return m.group(0)
+        path, _, frag = target.partition("#")
+        full = posixpath.normpath(posixpath.join(here, path)) if path else rel
+        if bang:  # image: pandoc runs from the repo root
+            return f"{bang}[{label}]({full}{title})"
+        if full.endswith(".md") and full in in_doc:
+            return f"[{label}](#{frag or anchor(full)})"
+        if full.endswith(".md"):
+            full = html_path(full)
+        return f"[{label}]({SITE_URL}{full}{'#' + frag if frag else ''})"
+
+    text = LINK.sub(fix, text)
+    # Give each chapter's first heading a fixed id, so links to the file land there.
+    return re.sub(r"^(# [^\n{]+?)[ \t]*$", rf"\1 {{#{anchor(rel)}}}", text, count=1, flags=re.M)
+
+
+def rewrite_for_html(rel, text):
+    def fix(m):
+        bang, label, target, title = m.groups()
+        if bang or SCHEME.match(target) or target.startswith("#"):
+            return m.group(0)
+        path, _, frag = target.partition("#")
+        if path.endswith(".md"):
+            path = html_path(path)
+        elif path.endswith("/"):
+            path += "index.html"
+        return f"[{label}]({path}{'#' + frag if frag else ''}{title})"
+
+    return LINK.sub(fix, text)
+
+
+def pandoc(args, cwd=ROOT):
+    result = subprocess.run(["pandoc", *args], cwd=cwd, capture_output=True, text=True)
+    if result.returncode != 0:
+        sys.exit(result.stderr)
+    for line in result.stderr.splitlines():
+        print("  pandoc:", line)
+
+
+def build_pdfs(out, version):
+    os.makedirs(out, exist_ok=True)
+    font = os.environ.get("PDF_MAINFONT")
+    with tempfile.TemporaryDirectory() as tmp:
+        for name, title, chapters, numbered in documents():
+            in_doc = set(chapters)
+            parts = []
+            for rel in chapters:
+                parts.append(rewrite_for_pdf(rel, read(rel), in_doc))
+            src = os.path.join(tmp, name + ".md")
+            with open(src, "w", encoding="utf-8") as f:
+                f.write("\n\n".join(parts))
+            args = [src, "-o", os.path.join(out, name + ".pdf"), "--pdf-engine=xelatex",
+                    "-M", f"title={title}", "-M", f"subtitle=Version {version}",
+                    "-V", "geometry:margin=2.2cm", "-V", "colorlinks=true",
+                    "--resource-path", ROOT]
+            if font:
+                args += ["-V", f"mainfont={font}"]
+            if numbered:
+                args += ["--toc", "--number-sections", "--top-level-division=chapter",
+                         "-V", "documentclass=report", "--shift-heading-level-by=0"]
+            print("pdf ", name)
+            pandoc(args)
+
+
+def site_files():
+    yield "README.md"
+    for d in SITE_DIRS:
+        for base, _, files in os.walk(os.path.join(ROOT, d)):
+            for f in sorted(files):
+                if f.endswith(".md"):
+                    yield os.path.relpath(os.path.join(base, f), ROOT).replace(os.sep, "/")
+
+
+def build_site(out, version):
+    if os.path.isdir(out):
+        shutil.rmtree(out)
+    os.makedirs(out)
+    shutil.copy(os.path.join(ROOT, ".github", "scripts", "site.css"), os.path.join(out, "site.css"))
+    open(os.path.join(out, ".nojekyll"), "w").close()
+    for d in FOLDERS:
+        images = os.path.join(ROOT, d, "images")
+        if os.path.isdir(images):
+            shutil.copytree(images, os.path.join(out, d, "images"),
+                            ignore=shutil.ignore_patterns(".gitkeep"))
+    with tempfile.TemporaryDirectory() as tmp:
+        for rel in site_files():
+            target = os.path.join(out, html_path(rel))
+            os.makedirs(os.path.dirname(target), exist_ok=True)
+            up = "../" * rel.count("/")
+            nav = os.path.join(tmp, "nav.html")
+            with open(nav, "w", encoding="utf-8") as f:
+                f.write(f'<nav><a href="{up}index.html">Home</a> · Version {version}</nav>\n')
+            src = os.path.join(tmp, "page.md")
+            with open(src, "w", encoding="utf-8") as f:
+                f.write(rewrite_for_html(rel, read(rel)))
+            print("html", rel)
+            pandoc([src, "-o", target, "--standalone", "--css", f"{up}site.css",
+                    "-M", f"pagetitle={title_of(rel)}", "--include-before-body", nav])
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--pdf", action="store_true")
+    p.add_argument("--html", action="store_true")
+    p.add_argument("--version", default="draft")
+    p.add_argument("--out", default=os.path.join(ROOT, "build"))
+    a = p.parse_args()
+    both = not (a.pdf or a.html)
+    if a.pdf or both:
+        build_pdfs(os.path.join(a.out, "pdf"), a.version)
+    if a.html or both:
+        build_site(os.path.join(a.out, "site"), a.version)
+        pdf_dir = os.path.join(a.out, "pdf")
+        if os.path.isdir(pdf_dir):
+            shutil.copytree(pdf_dir, os.path.join(a.out, "site", "pdf"))
+
+
+if __name__ == "__main__":
+    main()

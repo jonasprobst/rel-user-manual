@@ -1,0 +1,48 @@
+name: Release
+
+# A maintainer pushes a v* tag; this builds the PDFs and the website,
+# attaches them to a GitHub Release and publishes the website on GitHub Pages.
+on:
+  push:
+    tags: ["v*"]
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup-pandoc
+      - name: Build
+        run: python3 .github/scripts/build.py --version "${GITHUB_REF_NAME}"
+        env:
+          PDF_MAINFONT: DejaVu Sans
+      - name: Zip the website
+        run: cd build && zip -qr "rel-user-manual-${GITHUB_REF_NAME}-website.zip" site
+      - name: Create the GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" build/pdf/*.pdf build/*.zip \
+            --title "${GITHUB_REF_NAME}" --generate-notes --verify-tag
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

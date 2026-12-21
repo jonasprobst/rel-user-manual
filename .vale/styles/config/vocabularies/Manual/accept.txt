@@ -1,0 +1,15 @@
+CoughDetector
+DustMonitor
+DeviceTool
+microSD
+BOOT
+UTC
+UID
+UIDs
+halter
+trachea
+maintainer
+CSV
+WAV
+MTP
+RTC
