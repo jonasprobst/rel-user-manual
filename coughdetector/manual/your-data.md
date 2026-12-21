@@ -2,4 +2,4 @@
 
 > **Draft.** This chapter is not written yet.
 
-Covers: recording folders, file names and your unit ID.
+Covers: recording folders, file names and your device ID.

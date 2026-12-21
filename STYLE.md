@@ -29,16 +29,21 @@
 
 ## Terms
 
+Use the words the reader sees and says: the label on the device or screen, otherwise the everyday word. Write capitals only for product names, labels printed in capitals and abbreviations (USB-C, SD, UTC, ID).
+
 | Use | Not |
 |---|---|
-| CoughDetector, DustMonitor, Connect-Tool | Coughy, Dusty, detector, clock tool |
+| CoughDetector, DustMonitor, DeviceTool | Coughy, Dusty, detector, Connect-Tool, clock tool |
 | device (for both) | recorder, unit, board |
 | button | ON button, main button |
-| BOOT hole | BOOT button, reset hole |
-| status LED, battery LEDs | lights, battery bar |
-| microSD card, or card | SD-card, memory card |
+| update button (inside the small hole next to USB-C) | BOOT button, BOOT hole, reset hole |
+| status light, battery lights | status LED, battery LEDs, battery bar |
+| SD card, or card ("microSD" only in specifications) | SD-card, sd card, memory card |
+| device clock | UTC clock, RTC |
+| device ID (for example `C_001`) | unit ID, serial, device name |
 | recording, recording folder | session, session folder |
-| unit ID (for example `C_001`) | serial, device name |
 | maintainer | developer, support team |
+
+Until the firmware and DeviceTool messages change, write "update button (BOOT on screen)" the first time in a chapter.
 
 Vale checks the clear-cut terms in `.vale/styles/Manual/Terms.yml`. When you add a term here, add it there too if it is always wrong.

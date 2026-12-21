@@ -1,12 +1,11 @@
 CoughDetector
 DustMonitor
-Connect-Tool
+DeviceTool
 microSD
 BOOT
 UTC
 UID
 UIDs
-LEDs?
 halter
 trachea
 maintainer

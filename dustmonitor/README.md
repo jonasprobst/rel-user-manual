@@ -13,10 +13,10 @@ DustMonitor measures air quality near the horse: airborne dust, temperature and 
 The chapters in reading order. This list is also the order of the PDF.
 
 1. [Overview](manual/overview.md)
-2. [Buttons and LEDs](../shared/buttons-and-leds.md)
+2. [Buttons and lights](../shared/buttons-and-lights.md)
 3. [Charging](../shared/charging.md)
 4. [Before a study](manual/before-a-study.md)
-5. [Set the clock](../connect-tool/manual/set-the-clock.md)
+5. [Set the clock](../devicetool/manual/set-the-clock.md)
 6. [Recording](manual/recording.md)
 7. [After a study](manual/after-a-study.md)
 8. [Your data](manual/your-data.md)
@@ -24,7 +24,7 @@ The chapters in reading order. This list is also the order of the PDF.
 10. [Timing and synchronisation](../shared/timing-and-sync.md)
 11. [Troubleshooting](manual/troubleshooting.md)
 12. [Maintenance](manual/maintenance.md)
-13. [Update the firmware](../connect-tool/manual/update-firmware.md)
+13. [Update the firmware](../devicetool/manual/update-firmware.md)
 14. [Safety and care](manual/safety-and-care.md)
 15. [Battery safety](../shared/battery-safety.md)
 16. [Specifications](manual/specifications.md)

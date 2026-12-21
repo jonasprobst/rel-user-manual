@@ -7,11 +7,16 @@ swap:
   Dusty: DustMonitor
   '[Cc]ough [Dd]etector': CoughDetector
   '[Dd]ust [Mm]onitor': DustMonitor
-  'Connect Tool': Connect-Tool
-  '[Cc]lock tool': Connect-Tool
+  'Connect[- ][Tt]ool': DeviceTool
+  '[Dd]evice [Tt]ool': DeviceTool
+  '[Cc]lock tool': DeviceTool
   'ON button': button
   '[Mm]ain button': button
-  'BOOT button': BOOT hole
-  '[Rr]eset hole': BOOT hole
+  'BOOT (?:button|hole)': update button
+  '[Rr]eset hole': update button
+  '[Ss]tatus LED': status light
+  '[Bb]attery LEDs?': battery lights
+  '(?:SD-card|sd card|SD Card)': SD card
+  'UTC clock': device clock
+  '[Uu]nit ID': device ID
   'session folder': recording folder
-  'SD-card': microSD card

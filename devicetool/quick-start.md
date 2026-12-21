@@ -1,4 +1,4 @@
-# Connect-Tool Quick Start
+# DeviceTool Quick Start
 
 > **Draft.** This chapter is not written yet.
 

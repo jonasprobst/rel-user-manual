@@ -1,6 +1,6 @@
-# Connect-Tool
+# DeviceTool
 
-The Connect-Tool is a set of computer programs for CoughDetector and DustMonitor. It sets the device clock, converts magnetic data and updates the firmware. It runs on Windows and Linux; macOS is planned.
+DeviceTool is a set of computer programs for CoughDetector and DustMonitor. It sets the device clock, converts magnetic data and updates the firmware. It runs on Windows and Linux; macOS is planned.
 
 | Document | For |
 |---|---|

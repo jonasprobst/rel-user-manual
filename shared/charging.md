@@ -2,4 +2,4 @@
 
 > **Draft.** This chapter is not written yet.
 
-Covers: how to charge, what the battery LEDs show while charging, how long it takes, and charging limits.
+Covers: how to charge, what the battery lights show while charging, how long it takes, and charging limits.
