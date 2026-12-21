@@ -22,8 +22,8 @@ Read [STYLE.md](STYLE.md) before you write.
 ## Check your work
 
 ```sh
-python3 scripts/check_quick_start.py   # Quick Starts: at most 900 words
-python3 scripts/build.py               # PDFs and website in build/ (needs pandoc and XeLaTeX)
+python3 .github/scripts/check_quick_start.py   # Quick Starts: at most 900 words
+python3 .github/scripts/build.py               # PDFs and website in build/ (needs pandoc and XeLaTeX)
 ```
 
 CI also runs Vale and a link check on every PR.

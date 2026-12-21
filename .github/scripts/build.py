@@ -3,7 +3,7 @@
 
 CI runs this. Writers don't need to. Needs pandoc and, for PDFs, XeLaTeX.
 
-    python3 scripts/build.py [--pdf] [--html] [--version v0.1.0]
+    python3 .github/scripts/build.py [--pdf] [--html] [--version v0.1.0]
 
 With neither --pdf nor --html, builds both. Output goes to build/:
     build/pdf/<folder>-<document>.pdf
@@ -21,7 +21,7 @@ import subprocess
 import sys
 import tempfile
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 FOLDERS = ["coughdetector", "dustmonitor", "connect-tool"]
 SITE_DIRS = ["shared"] + FOLDERS  # plus the top-level README.md
 SITE_URL = os.environ.get("SITE_URL", "https://jonasprobst.github.io/rel-user-manual/")
@@ -162,7 +162,7 @@ def build_site(out, version):
     if os.path.isdir(out):
         shutil.rmtree(out)
     os.makedirs(out)
-    shutil.copy(os.path.join(ROOT, "scripts", "site.css"), os.path.join(out, "site.css"))
+    shutil.copy(os.path.join(ROOT, ".github", "scripts", "site.css"), os.path.join(out, "site.css"))
     open(os.path.join(out, ".nojekyll"), "w").close()
     for d in FOLDERS:
         images = os.path.join(ROOT, d, "images")

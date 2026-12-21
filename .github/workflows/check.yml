@@ -40,7 +40,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: python3 scripts/check_quick_start.py
+      - run: python3 .github/scripts/check_quick_start.py
 
   build:
     name: Build PDFs and website
@@ -48,7 +48,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup-pandoc
-      - run: python3 scripts/build.py --version "pr-${{ github.event.pull_request.number || 'manual' }}"
+      - run: python3 .github/scripts/build.py --version "pr-${{ github.event.pull_request.number || 'manual' }}"
         env:
           PDF_MAINFONT: DejaVu Sans
       - uses: actions/upload-artifact@v7

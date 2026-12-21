@@ -6,7 +6,7 @@ import re
 import sys
 
 MAX_WORDS = 900
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 failed = False
 for path in sorted(glob.glob(os.path.join(ROOT, "*", "quick-start.md"))):
