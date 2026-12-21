@@ -40,3 +40,5 @@
 | recording, recording folder | session, session folder |
 | unit ID (for example `C_001`) | serial, device name |
 | maintainer | developer, support team |
+
+Vale checks the clear-cut terms in `.vale/styles/Manual/Terms.yml`. When you add a term here, add it there too if it is always wrong.
