@@ -13,3 +13,5 @@ CSV
 WAV
 MTP
 RTC
+Plantower
+Sensirion
