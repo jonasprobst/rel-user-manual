@@ -10,5 +10,7 @@ CSV
 WAV
 MTP
 RTC
+Plantower
+Sensirion
 Calc
 jonasprobst
