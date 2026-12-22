@@ -6,12 +6,11 @@ BOOT
 UTC
 UID
 UIDs
-halter
-trachea
-maintainer
 CSV
 WAV
 MTP
 RTC
 Plantower
 Sensirion
+Calc
+jonasprobst
