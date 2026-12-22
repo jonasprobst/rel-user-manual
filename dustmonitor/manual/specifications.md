@@ -1,5 +1,45 @@
 # Specifications
 
-> **Draft.** This chapter is not written yet.
+## Device
 
-Covers: size, weight, battery, runtime, sensors, card type and card use per hour.
+| | |
+|---|---|
+| Size | To be measured |
+| Weight | To be measured, with and without the halter |
+| Water | Water-resistant. Not for use under water. |
+
+## Battery and charging
+
+| | |
+|---|---|
+| Battery | Two 18650 lithium-ion cells. Model: to be confirmed. |
+| Runtime on a full charge | To be measured. Target: at least 72 hours. |
+| Charging | USB-C, 5 V, up to 3 A |
+| Charge time | To be measured |
+| Recording starts | Only above 15% charge |
+| Recording stops | At 10% charge or less |
+
+## Sensors
+
+| Sensor | What it records | Rate |
+|---|---|---|
+| Dust sensor (Plantower PMS7003) | Dust mass (PM1, PM2.5, PM10) and particle counts | About one reading per second |
+| Temperature and humidity sensor (Sensirion SHT40) | Air temperature and relative humidity | One reading per second |
+| Beeper | A short beep at the start of a recording and once an hour | — |
+
+The dust sensor needs 30 seconds to settle after a recording starts.
+
+## Storage
+
+| | |
+|---|---|
+| SD card | microSD, 64 GB, prepared by the maintainer |
+| Card use | To be measured. The files are small text files. |
+| Recording files | A new file every hour |
+
+## Clock
+
+| | |
+|---|---|
+| Time | UTC |
+| Drift | A few seconds a day, from the clock crystal's specification. Not measured on these devices. |
