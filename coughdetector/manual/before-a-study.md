@@ -32,7 +32,7 @@ CoughDetector also stops charging when its batteries are too warm or too cold, t
 
 ## Check that the SD card has room
 
-A 72-hour recording needs about 27 GB, and the SD card holds 64 GB. So an SD card with no old recordings on it has room for two studies.
+A 72-hour recording needs about 27 GB. An SD card with no old recordings on it has room for two studies.
 
 1. Connect CoughDetector to your computer with the USB-C cable.
 2. Open CoughDetector in your computer's file browser.

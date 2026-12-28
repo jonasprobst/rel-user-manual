@@ -33,7 +33,7 @@ The dust sensor needs to warm up after a recording starts. Its datasheet asks fo
 
 | | |
 |---|---|
-| SD card | microSD, 64 GB, prepared by the maintainer |
+| SD card | microSD, fitted at delivery. DustMonitor works only with this card. |
 | Card use | To be measured. The files are small text files. |
 | Recording files | A new file every hour |
 
