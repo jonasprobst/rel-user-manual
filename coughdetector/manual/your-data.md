@@ -98,4 +98,4 @@ The device clock can drift by a few seconds a day, more when it is much warmer o
 
 If the clock is not set, CoughDetector still records, but its dates and times are wrong. Folder names then show `NO_RTC`, and logs show `utc=invalid_rtc` instead of a time.
 
-Times inside a recording are calculated by counting samples. Over a long recording, this can differ from clock time: one test in December 2026 found differences of several seconds per hour. If you need to align recordings with each other or with a camera, contact the maintainer before analysis.
+Times inside a recording are calculated by counting sound samples. The sound is timed by a crystal, like the device clock. In a December 2026 test, the two differed by about 0.02 seconds per hour. Alignment with a camera has not been tested.
