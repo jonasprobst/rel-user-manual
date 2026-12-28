@@ -25,6 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 FOLDERS = ["coughdetector", "dustmonitor", "devicetool"]
 SITE_DIRS = ["shared"] + FOLDERS  # plus the top-level README.md
 SITE_URL = os.environ.get("SITE_URL", "https://jonasprobst.github.io/rel-user-manual/")
+REPO_URL = os.environ.get("REPO_URL", "https://github.com/jonasprobst/rel-user-manual/")
 LINK = re.compile(r'(!?)\[([^\]]*)\]\(([^)\s]+)((?:\s+"[^"]*")?)\)')
 SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:", re.I)
 
@@ -78,6 +79,23 @@ def html_path(rel):
     return base
 
 
+def site_only_in_repo(full):
+    """True for a Markdown file or folder in the repo that the site doesn't publish."""
+    if not hasattr(site_only_in_repo, "pages"):
+        site_only_in_repo.pages = set(site_files())
+    pages = site_only_in_repo.pages
+    if full.endswith(".md"):
+        return full not in pages
+    folder = os.path.isdir(os.path.join(ROOT, full))
+    return folder and posixpath.join(full, "README.md") not in pages
+
+
+def repo_link(full, frag):
+    """Link to a repo file or folder that the site doesn't publish, such as AGENTS.md."""
+    kind = "tree" if os.path.isdir(os.path.join(ROOT, full)) else "blob"
+    return f"{REPO_URL}{kind}/main/{full}{'#' + frag if frag else ''}"
+
+
 def rewrite_for_pdf(rel, text, in_doc):
     """Make links and images work once chapters from several folders are joined."""
     here = posixpath.dirname(rel)
@@ -92,6 +110,8 @@ def rewrite_for_pdf(rel, text, in_doc):
             return f"{bang}[{label}]({full}{title})"
         if full.endswith(".md") and full in in_doc:
             return f"[{label}](#{frag or anchor(full)})"
+        if site_only_in_repo(full):
+            return f"[{label}]({repo_link(full, frag)})"
         if full.endswith(".md"):
             full = html_path(full)
         return f"[{label}]({SITE_URL}{full}{'#' + frag if frag else ''})"
@@ -102,11 +122,16 @@ def rewrite_for_pdf(rel, text, in_doc):
 
 
 def rewrite_for_html(rel, text):
+    here = posixpath.dirname(rel)
+
     def fix(m):
         bang, label, target, title = m.groups()
         if bang or SCHEME.match(target) or target.startswith("#"):
             return m.group(0)
         path, _, frag = target.partition("#")
+        full = posixpath.normpath(posixpath.join(here, path)) if path else rel
+        if site_only_in_repo(full):
+            return f"[{label}]({repo_link(full, frag)}{title})"
         if path.endswith(".md"):
             path = html_path(path)
         elif path.endswith("/"):
@@ -185,6 +210,25 @@ def build_site(out, version):
                     "-M", f"pagetitle={title_of(rel)}", "--include-before-body", nav])
 
 
+def check_site(out):
+    """Fail if a page links to a local file that the site doesn't have."""
+    attr = re.compile(r'(?:href|src)="([^"#]+)(?:#[^"]*)?"')
+    broken = []
+    for base, _, files in os.walk(out):
+        for f in files:
+            if not f.endswith(".html"):
+                continue
+            page = os.path.join(base, f)
+            with open(page, encoding="utf-8") as fh:
+                for target in attr.findall(fh.read()):
+                    if SCHEME.match(target) or target.startswith("//"):
+                        continue
+                    if not os.path.exists(os.path.normpath(os.path.join(base, target))):
+                        broken.append(f"{os.path.relpath(page, out)} -> {target}")
+    if broken:
+        sys.exit("Broken links on the site:\n  " + "\n  ".join(broken))
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--pdf", action="store_true")
@@ -200,6 +244,7 @@ def main():
         pdf_dir = os.path.join(a.out, "pdf")
         if os.path.isdir(pdf_dir):
             shutil.copytree(pdf_dir, os.path.join(a.out, "site", "pdf"))
+        check_site(os.path.join(a.out, "site"))
 
 
 if __name__ == "__main__":
