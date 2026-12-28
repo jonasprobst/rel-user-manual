@@ -8,11 +8,13 @@ You need: DustMonitor on its halter, the USB-C cable, the power adapter, and a W
 
 Open only the USB-C cover. Only the maintainer opens the SD card cover.
 
+> **Warning:** DustMonitor runs on lithium-ion cells. If it gets hot, smells, hisses, swells or smokes, follow the emergency card. [Battery safety](manual/care-and-maintenance.md#battery-safety) has the rules for handling it.
+
 ## 1. Charge the device
 
-1. Open the USB-C cover and connect the device to the power adapter.
-2. Wait until all five battery lights are green.
-3. Unplug the cable and close the USB-C cover.
+1. At the charging point, open the USB-C cover and connect the device to the power adapter from the kit.
+2. Stay with it until all five battery lights are green.
+3. Unplug the cable, close the USB-C cover, and write the charge on the charging sheet.
 
 **Result:** The device is fully charged and turns off.
 
@@ -32,9 +34,10 @@ Open only the USB-C cover. Only the maintainer opens the SD card cover.
 
 ## 3. Put on the halter
 
-1. Put the halter on the horse. DustMonitor is on the left side.
-2. Check that the air inlet on the short end faces the horse's nostril.
-3. Check that the air inlet and outlet are free.
+1. Check that the device is undamaged, cold and doesn't smell.
+2. Put the halter on the horse. DustMonitor is on the left side.
+3. Check that the air inlet on the short end faces the horse's nostril.
+4. Check that the air inlet and outlet are free.
 
 **Result:** DustMonitor sits on the left side of the halter, with its inlet towards the nostril.
 

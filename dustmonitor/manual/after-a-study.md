@@ -33,4 +33,4 @@ DustMonitor doesn't let you delete files over USB yet. The recordings stay on th
 
 ## Put DustMonitor away
 
-Clean DustMonitor, as described in [Care and maintenance](care-and-maintenance.md#cleaning). Charge it if the next study is soon. For longer storage, see [Storage](care-and-maintenance.md#storage).
+Clean DustMonitor, as described in [Care and maintenance](care-and-maintenance.md#cleaning). Charge it if the next study is soon. For longer storage, see [Store and carry DustMonitor](care-and-maintenance.md#store-and-carry-dustmonitor).

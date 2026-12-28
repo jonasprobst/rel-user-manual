@@ -6,7 +6,7 @@ Find what you see in the left column. If nothing here helps, [get help](#get-hel
 
 | What you see | Likely cause | What to do |
 |---|---|---|
-| The lights stay off when you press the button. | DustMonitor is off, or the battery is empty. | Hold the button for 5–6 seconds. If nothing happens, [charge it](before-a-study.md#charge-dustmonitor). |
+| The lights stay off when you press the button. | DustMonitor is off, or the battery is empty. | Hold the button for 5–6 seconds. If nothing happens, [charge it](before-a-study.md#charge-dustmonitor). If it still won't turn on, it is a [suspect device](care-and-maintenance.md#put-a-suspect-device-aside). |
 | DustMonitor doesn't respond. | It is stuck. | Hold the button for about 20 seconds, until it restarts. |
 | The status light flashes red briefly after you turn DustMonitor on. | The clock is not set. | [Set the clock](../../devicetool/manual/set-the-clock.md). DustMonitor can still record, but its times are wrong. |
 | The status light is red while you hold the button. | A USB cable is connected. The button doesn't work with USB. | Unplug the USB cable. |
@@ -26,8 +26,8 @@ Find what you see in the left column. If nothing here helps, [get help](#get-hel
 
 | What you see | Likely cause | What to do |
 |---|---|---|
-| DustMonitor doesn't charge. | The cable or power adapter doesn't work, or the battery is too warm or too cold. | Try another cable or power adapter, at room temperature. |
-| DustMonitor doesn't charge or appear on the computer when connected to a docking station's charging port. | Some docking station ports don't work with DustMonitor. | Use a normal USB port on the computer, or the power adapter. |
+| DustMonitor doesn't charge. | The cable doesn't work, or the battery is too warm or too cold. | Try another USB-C cable, at 10–30 °C. If it still doesn't charge, it is a [suspect device](care-and-maintenance.md#put-a-suspect-device-aside). |
+| DustMonitor doesn't appear on the computer when connected to a docking station's port. | Some docking station ports don't work with DustMonitor. | Connect it to a USB port on the computer itself. To charge it, use the power adapter from the kit. |
 | The computer doesn't show DustMonitor. | It is recording, or the cable only charges. | Stop the recording. Try another cable. |
 | All five battery lights are yellow. | DustMonitor doesn't know the charge level. | Charge it fully. |
 

@@ -9,6 +9,8 @@ Prepare CoughDetector the day before a study, so it is ready when you fit it:
 
 ## Charge CoughDetector
 
+> **Warning:** Charge CoughDetector only at the charging point, with the power adapter from the kit, and stay while it charges. Never charge a damaged device. [Charge safely](care-and-maintenance.md#charge-safely) has all the rules.
+
 **Before you start:** Stop any recording. CoughDetector doesn't charge while it records.
 
 1. Open the USB-C cover, and connect CoughDetector to the power adapter from the kit.
@@ -17,7 +19,7 @@ Prepare CoughDetector the day before a study, so it is ready when you fit it:
 
 **Result:** CoughDetector is fully charged. It turns off when you unplug the cable.
 
-The power adapter charges fastest. A computer's USB port also works, but more slowly. While a USB cable is connected, the status light is blue, and the battery lights show the progress:
+While the cable is connected, the status light is blue, and the battery lights show the progress:
 
 | Battery lights | Meaning |
 |---|---|
@@ -26,7 +28,7 @@ The power adapter charges fastest. A computer's USB port also works, but more sl
 | All five green | Fully charged. |
 | All five yellow, pulsing | Charging, but CoughDetector doesn't know the charge level yet. |
 
-CoughDetector also stops charging when its batteries are too warm or too cold, to protect them. Charge it at room temperature. If it still doesn't charge, see [Troubleshooting](troubleshooting.md#charging-and-computer-problems).
+CoughDetector also stops charging when its batteries are too warm or too cold, to protect them. Charge it at 10–30 °C. If it still doesn't charge, see [Troubleshooting](troubleshooting.md#charging-and-computer-problems).
 
 ## Check that the SD card has room
 

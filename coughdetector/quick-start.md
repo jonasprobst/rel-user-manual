@@ -8,11 +8,13 @@ You need: CoughDetector, the collar, the USB-C cable, the power adapter, and a W
 
 Open only the USB-C cover. Only the maintainer opens the SD card cover.
 
+> **Warning:** CoughDetector runs on lithium-ion cells. If it gets hot, smells, hisses, swells or smokes, follow the emergency card. [Battery safety](manual/care-and-maintenance.md#battery-safety) has the rules for handling it.
+
 ## 1. Charge the device
 
-1. Open the USB-C cover and connect the device to the power adapter.
-2. Wait until all five battery lights are green.
-3. Unplug the cable and close the USB-C cover.
+1. At the charging point, open the USB-C cover and connect the device to the power adapter from the kit.
+2. Stay with it until all five battery lights are green.
+3. Unplug the cable, close the USB-C cover, and write the charge on the charging sheet.
 
 **Result:** The device is fully charged and turns off.
 
@@ -32,10 +34,11 @@ Open only the USB-C cover. Only the maintainer opens the SD card cover.
 
 ## 3. Fit the collar
 
-1. Attach CoughDetector to the collar.
-2. Put the collar around the horse's neck, with the device over the trachea.
-3. Check that the microphone opening on top faces outwards and is free.
-4. Tighten the collar so the device can't move, without pressing.
+1. Check that the device is undamaged, cold and doesn't smell.
+2. Attach CoughDetector to the collar.
+3. Put the collar around the horse's neck, with the device over the trachea.
+4. Check that the microphone opening on top is not covered.
+5. Tighten the collar so the device can't move, without pressing.
 
 **Result:** The device sits firmly over the trachea and doesn't rub.
 
