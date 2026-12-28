@@ -27,7 +27,7 @@
 | Temperature and humidity sensor (Sensirion SHT40) | Air temperature and relative humidity | One reading per second |
 | Beeper | A short beep at the start of a recording and once an hour | — |
 
-The dust sensor needs 30 seconds to settle after a recording starts.
+The dust sensor needs to warm up after a recording starts. Its datasheet asks for at least 30 seconds. The manual uses 60 seconds to be safe. Warm-up has not been measured on DustMonitor.
 
 ## Storage
 
