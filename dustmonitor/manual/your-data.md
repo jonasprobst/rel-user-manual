@@ -32,7 +32,7 @@ If the clock was not set, the date and time are replaced by `NO_RTC`.
 
 A new file starts every hour. The first file has the number `0000000`. You can open the CSV files in a spreadsheet.
 
-The dust sensor needs 30 seconds after the start of a recording to settle. Those first rows are marked, so analysts can leave them out. You don't need to do anything.
+The dust sensor needs to warm up after the start of a recording, so analysts leave out the first 60 seconds of dust readings. You don't need to do anything.
 
 Recordings made with older firmware may have lowercase file names. Don't rename files.
 

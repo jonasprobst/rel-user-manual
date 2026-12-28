@@ -43,7 +43,7 @@ For older files with `#` comment lines, skip those lines when you import.
 |---|---|
 | `sequence` | Reading number, continuing across files |
 | `rx_checkpoint_us`, `checkpoint_kind`, `gap_us` | When the reading arrived, in microseconds. Not the moment the sensor measured. [Correct the time](#correct-the-dust-reading-times) before you use it. |
-| `warmup_lt30s` | `1` during the first 30 seconds after the sensor started. Leave these rows out when you need settled values. |
+| `warmup_lt30s` | `1` during the first 30 seconds after the sensor started. Leave out more than these rows: see the note below. |
 | `version`, `error_code` | Sensor status |
 | `pm1_cf1_ug_m3`, `pm2_5_cf1_ug_m3`, `pm10_cf1_ug_m3` | PM1, PM2.5 and PM10 in µg/m³, CF=1 values |
 | `pm1_atmos_ug_m3`, `pm2_5_atmos_ug_m3`, `pm10_atmos_ug_m3` | PM1, PM2.5 and PM10 in µg/m³, atmospheric values |
@@ -51,6 +51,8 @@ For older files with `#` comment lines, skip those lines when you import.
 | `checksum`, `dma_end_offset` | Data checks. Keep them. |
 
 The sensor sends a reading about once a second, not on an exact schedule. Use `rx_checkpoint_us` and `gap_us` to see the real spacing.
+
+> **Note:** Leave out the dust readings from the first 60 seconds of each recording: the sensor needs this time to warm up. These are the rows in the first file where `rx_checkpoint_us` is below `60000000`. The `warmup_lt30s` column marks only the first 30 seconds.
 
 ## Temperature and humidity columns (`S*.CSV`)
 
