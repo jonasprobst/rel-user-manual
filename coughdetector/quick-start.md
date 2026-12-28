@@ -64,7 +64,7 @@ After the study, usually 72 hours:
 
 1. Check the clock first: in the `clock` folder, run `detector-clock.exe --status` (Windows) or `sh ./detector-clock.sh --status` (Linux). Write down the **Clock difference**.
 2. Connect the device to your computer and wait until the status light is blue.
-3. Copy the whole recording folder, for example `C_001_20261218_213045_ABCDEF01_00`, to your computer.
+3. Copy the whole recording folder, for example `C_001_20261218_213045_20261028_00`, to your computer.
 4. Eject the device, unplug the cable and close the USB-C cover.
 5. Charge the device for the next study.
 
