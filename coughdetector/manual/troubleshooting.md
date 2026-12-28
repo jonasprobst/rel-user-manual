@@ -33,7 +33,7 @@ For problems with the DeviceTool programs, see [DeviceTool troubleshooting](../.
 
 ## Get help
 
-Contact the maintainer: [jonasprobst on GitHub](https://github.com/jonasprobst). Send:
+Contact the maintainer: [janusnaefus on GitHub](https://github.com/janusnaefus). Send:
 
 - the device ID, for example `C_001`;
 - the firmware version, from the `boot` entry in `C_001_EVENTS.LOG`;

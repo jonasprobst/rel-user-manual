@@ -37,4 +37,4 @@ On Linux, if the program can't access the device, ask your administrator for acc
 
 This guide matches DeviceTool 0.4.0 (19 December 2026).
 
-For help, see [Troubleshooting](manual/troubleshooting.md), or contact the maintainer: [jonasprobst on GitHub](https://github.com/jonasprobst).
+For help, see [Troubleshooting](manual/troubleshooting.md), or contact the maintainer: [janusnaefus on GitHub](https://github.com/janusnaefus).

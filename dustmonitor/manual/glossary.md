@@ -25,7 +25,7 @@
 : The software inside DustMonitor.
 
 **Maintainer**
-: The person who looks after the devices and this documentation. Contact them for help, spare SD cards and firmware updates.
+: The person who looks after the devices. Contact them for help, spare SD cards and firmware updates.
 
 **MTP**
 : The way a computer shows DustMonitor's files over USB, the same way it shows a phone's photos.

@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Find what you see in the left column. If nothing here helps, contact the maintainer: [jonasprobst on GitHub](https://github.com/jonasprobst).
+Find what you see in the left column. If nothing here helps, contact the maintainer: [janusnaefus on GitHub](https://github.com/janusnaefus).
 
 ## All programs
 
