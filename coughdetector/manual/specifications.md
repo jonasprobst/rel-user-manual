@@ -31,7 +31,7 @@
 
 | | |
 |---|---|
-| SD card | microSD, 64 GB, prepared by the maintainer |
+| SD card | microSD, fitted at delivery. CoughDetector works only with this card. |
 | Card use | About 370 MB per hour, about 27 GB for 72 hours. Calculated from the sample rates. |
 | Recording files | A new file every hour |
 
