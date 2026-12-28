@@ -98,4 +98,4 @@ The device clock can drift by a few seconds a day, more when it is much warmer o
 
 If the clock is not set, DustMonitor still records, but its dates and times are wrong. Folder names then show `NO_RTC`, and logs show `utc=invalid_rtc` instead of a time.
 
-Times inside a recording are calculated by counting samples. Over a long recording, this can differ from clock time: one test in December 2026 found differences of several seconds per hour. If you need to align recordings with each other or with a camera, contact the maintainer before analysis.
+The times of the dust readings and beeps come from a counter that is not crystal-accurate. In a December 2026 test it ran 13.7 seconds per hour fast: about 16 minutes over 72 hours. Correct these times before you use them, as described in [Correct the dust reading times](../data-reference.md#correct-the-dust-reading-times).

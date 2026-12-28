@@ -42,7 +42,7 @@ For older files with `#` comment lines, skip those lines when you import.
 | Columns | Meaning |
 |---|---|
 | `sequence` | Reading number, continuing across files |
-| `rx_checkpoint_us`, `checkpoint_kind`, `gap_us` | When the reading arrived, in microseconds. Not the moment the sensor measured. |
+| `rx_checkpoint_us`, `checkpoint_kind`, `gap_us` | When the reading arrived, in microseconds. Not the moment the sensor measured. [Correct the time](#correct-the-dust-reading-times) before you use it. |
 | `warmup_lt30s` | `1` during the first 30 seconds after the sensor started. Leave these rows out when you need settled values. |
 | `version`, `error_code` | Sensor status |
 | `pm1_cf1_ug_m3`, `pm2_5_cf1_ug_m3`, `pm10_cf1_ug_m3` | PM1, PM2.5 and PM10 in µg/m³, CF=1 values |
@@ -71,7 +71,21 @@ A failed or cancelled reading keeps its row, with the measurement cells empty. U
 
 Dust readings and temperature readings have their own timing. A row number or file number doesn't tell you which readings happened at the same time. Use the time columns.
 
-The device beeps (4 kHz) at the start of a recording and once an hour. Each beep has a `beep` entry in `SESSION.LOG` with its timing. You can use it to match DustMonitor with a camera or a sound recording, to within the time range in the log.
+### Correct the dust reading times
+
+The dust readings and beeps are timed by a counter that is not crystal-accurate. In a December 2026 test it ran 13.7 seconds per hour fast. The error differs between devices and with temperature, so correct each recording on its own. The temperature rows record the counter and the device clock side by side:
+
+1. In the `S*.CSV` files, use the rows with `status` = `1`.
+2. For each row, take the middle of `rtc_before_ms` and `rtc_after_ms`. This is the device-clock time in milliseconds.
+3. Fit a straight line of that time against `pm_elapsed_us`, for example with `SLOPE` and `INTERCEPT` in a spreadsheet.
+4. Apply the line to `rx_checkpoint_us` of each dust reading and to the `_us` times of each `beep` entry.
+5. For UTC, find `acquisition_anchor` in `SESSION.LOG`. Add the time since its `rtc_monotonic_ms` to its `utc_stamp` and `utc_subsecond_ticks` (in 1/1024 s).
+
+**Result:** Each dust reading and beep has a time on the device clock. In the December test, the line fitted to within 0.3 seconds over 15 hours.
+
+### Match with other equipment
+
+The device beeps (4 kHz) at the start of a recording and once an hour. Each beep has a `beep` entry in `SESSION.LOG` with its timing. Correct its times first. Then you can use it to match DustMonitor with a camera or a sound recording, within the time range in the log.
 
 Read [Times and the device clock](manual/your-data.md#times-and-the-device-clock) before you align recordings with other equipment.
 
@@ -83,7 +97,7 @@ Read [Times and the device clock](manual/your-data.md#times-and-the-device-clock
 |---|---|
 | `session_start` | `rtc_valid` (clock set), `chunk_seconds` (file length), `path` (recording folder) |
 | `file_layout` | The names of the dust and temperature files |
-| `acquisition_anchor` | Times that link the device clock to the dust sensor's clock |
+| `acquisition_anchor` | Links the device clock to UTC at the start of the recording: `rtc_monotonic_ms`, `utc_stamp`, `utc_subsecond_ticks` |
 | `record_stop`, `session_stop` | `pm_frames` and `sht_rows` (number of rows), `complete_recording` |
 | `session_stop` | Why the recording ended: `button`, `shutdown`, `capacity` (card full), `bench` or `acquisition_fault` |
 | `battery` | `voltage_mV`, `soc_percent` (charge in %), `remaining_mAh`, `full_mAh`. Use them only when `valid=1`. |
