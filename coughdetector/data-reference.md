@@ -16,11 +16,11 @@ Sound and motion files hold one hour each; the last one can be shorter. Magnetic
 
 ### Folder name
 
-`<device ID>_<YYYYMMDD>_<HHMMSS>_<code>_<nn>`, for example `C_001_20261218_213045_ABCDEF01_00`.
+`<device ID>_<YYYYMMDD>_<HHMMSS>_20261028_<nn>`, for example `C_001_20261218_213045_20261028_00`.
 
 - Date and time are the UTC time the recording was set up.
-- `<code>` is a random 8-character code. `<nn>` counts up from `00` if the name already exists.
-- Without a set clock, the name is `<device ID>_NO_RTC_<code>_<nn>`.
+- `<nn>` counts up from `00` if the name already exists.
+- Without a set clock, the name is `<device ID>_NO_RTC_20261028_<nn>`.
 
 Older firmware wrote lowercase file names. Don't rename them.
 

@@ -10,14 +10,14 @@ The device ID stays the same when you set the clock or change the card. A CoughD
 
 ## Recording folders
 
-A folder name has five parts, for example `C_001_20261218_213045_ABCDEF01_00`:
+A folder name has five parts, for example `C_001_20261218_213045_20261028_00`:
 
 | Part | Example | Meaning |
 |---|---|---|
 | Device ID | `C_001` | The device that made the recording |
 | Date | `20261218` | Start date in UTC: 18 December 2026 |
 | Time | `213045` | Start time in UTC: 21:30:45 |
-| Code | `ABCDEF01` | A random code that keeps names unique |
+| Code | `20261028` | A fixed code, the same in every folder |
 | Number | `00` | Counts up if a name already exists |
 
 If the clock was not set, the date and time are replaced by `NO_RTC`.
