@@ -1,53 +1,56 @@
 # Recording
 
-A recording runs until you stop it, the battery runs low or the SD card is full. A typical recording runs for 72 hours.
+A typical recording runs for 72 hours. DustMonitor records until you stop it, or until the battery runs low or the SD card is full.
+
+Before you put on the halter, charge DustMonitor and set its clock, as described in [Before a study](before-a-study.md).
 
 ## Put the halter on the horse
 
-**Before you start:** Charge the device and set its clock, as described in [Before a study](before-a-study.md).
+DustMonitor is fixed to the left side of the halter. Its air inlet, the round opening on the short end, takes in the air the horse breathes.
 
-1. Put the halter on the horse. DustMonitor is on the left side.
-2. Check that the air inlet on the short end faces the horse's nostril.
-3. Check that the air inlet and outlet are free.
+1. Put the halter on the horse.
+2. Check that the air inlet faces the horse's nostril.
+3. Check that the air inlet and the air outlet on the long side are free.
 
-**Result:** DustMonitor sits on the left side of the halter, with its inlet towards the nostril.
+**Result:** DustMonitor sits on the left side of the halter, with its inlet towards the nostril. It needs no further checks during the recording.
 
 ## Start a recording
 
+If DustMonitor is off, hold the button for 5–6 seconds, then release it. It is off after charging. The status light turns green.
+
+If the status light flashes red briefly first, the device clock is not set. DustMonitor would still record, but with wrong dates and times. [Set the clock](../../devicetool/manual/set-the-clock.md) before you go on.
+
+To start the recording:
+
 1. Press the button once. The lights turn on.
-2. Release the button, then press it again within 5 seconds.
+2. Press it again within 5 seconds.
 
-**Result:** The status light turns yellow, then pink, and the device beeps once. The device is recording.
+**Result:** The status light turns yellow while DustMonitor prepares the recording, then pink, and DustMonitor beeps once. Pink means it is recording.
 
-After 5 seconds, the lights turn off to save power. The recording continues.
+After 5 seconds, the lights go out to save battery. The recording carries on.
 
-The device beeps once an hour during a recording. Stable staff and horse owners may want to know.
+## During the recording
 
-## Check that the device is recording
+To see whether DustMonitor is still recording, press the button once. A pink status light means it is. A single press only shows the status, and never stops a recording.
 
-1. Press the button once.
+DustMonitor beeps once an hour while it records. Stable staff and horse owners may want to know.
 
-**Result:** The status light is pink.
-
-Pressing once only shows the status. It doesn't stop the recording.
+> **Caution:** Don't connect a USB cable during a recording. DustMonitor doesn't charge while it records. When you unplug the cable, the recording stops and DustMonitor turns off.
 
 ## Stop a recording
 
-1. Press the button once. The lights turn on.
-2. Release the button, then press it again within 5 seconds.
+Stop the recording the same way you started it: press the button once, then again within 5 seconds. If the lights are still on from an earlier press, one press is enough.
 
-**Result:** The status light turns yellow while the device closes the recording, then green.
-
-> **Caution:** Don't connect a USB cable during a recording. When you unplug it again, the recording stops and the device turns off.
+The status light turns yellow while DustMonitor closes the recording, then green. The recording is now complete. [After a study](after-a-study.md) explains how to copy it to your computer.
 
 ## When a recording stops by itself
 
-| Why | What happens |
+| Why it stops | What DustMonitor does |
 |---|---|
-| The battery is low (10% or less) | The device closes the recording and turns off. |
-| The SD card is full | The device closes the recording. |
-| A USB cable was unplugged | The device closes the recording and turns off. |
+| The battery is at 10% or less. | Closes the recording and turns off. |
+| The SD card is full. | Closes the recording. |
+| A USB cable was unplugged. | Closes the recording and turns off. |
 
-The device never restarts a recording by itself. To record again, charge the device if needed and start a new recording. It goes into a new recording folder.
+DustMonitor never restarts a recording by itself. To record again, charge it if needed and start a new recording, which goes into a new recording folder. A recording doesn't start when the battery is below 15%.
 
-A recording doesn't start when the battery is below 15%. Charge the device first.
+The `session_stop` entry in the recording's `SESSION.LOG` shows why a recording stopped. See [Logs](your-data.md#logs).

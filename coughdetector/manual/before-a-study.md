@@ -1,33 +1,53 @@
 # Before a study
 
-Do these checks the day before a study, so the device is ready when you fit it.
+Prepare CoughDetector the day before a study, so it is ready when you fit it:
 
-## Checklist
-
-1. [Charge the device](../../shared/charging.md) until all five battery lights are green.
-2. [Set the clock](../../devicetool/manual/set-the-clock.md).
-3. Check that the SD card has space for the study.
+1. Charge it.
+2. [Set its clock](../../devicetool/manual/set-the-clock.md).
+3. Check that the SD card has room for the study.
 4. Make a short test recording.
 
-## Check the space on the SD card
+## Charge CoughDetector
 
-A 72-hour recording needs about 27 GB. The SD card holds 64 GB.
+**Before you start:** Stop any recording. CoughDetector doesn't charge while it records.
 
-1. Connect the device to your computer with the USB-C cable.
-2. Open the device in your computer's file browser.
-3. If old recording folders are still on the card, copy and delete them as described in [After a study](after-a-study.md).
+1. Open the USB-C cover, and connect CoughDetector to the power adapter from the kit.
+2. Wait until all five battery lights are green.
+3. Unplug the cable and close the USB-C cover.
 
-**Result:** The card has at least 27 GB free.
+**Result:** CoughDetector is fully charged. It turns off when you unplug the cable.
+
+The power adapter charges fastest. A computer's USB port also works, but more slowly. While a USB cable is connected, the status light is blue, and the battery lights show the progress:
+
+| Battery lights | Meaning |
+|---|---|
+| White, and the next one pulsing | Charging. The white lights are already charged. Faster pulsing means faster charging. |
+| A steady, dim light | Charging very slowly or not at all. This is normal when the battery is almost full. |
+| All five green | Fully charged. |
+| All five yellow, pulsing | Charging, but CoughDetector doesn't know the charge level yet. |
+
+CoughDetector also stops charging when its batteries are too warm or too cold, to protect them. Charge it at room temperature. If it still doesn't charge, see [Troubleshooting](troubleshooting.md#charging-and-computer-problems).
+
+## Check that the SD card has room
+
+A 72-hour recording needs about 27 GB, and the SD card holds 64 GB. So an SD card with no old recordings on it has room for two studies.
+
+1. Connect CoughDetector to your computer with the USB-C cable.
+2. Open CoughDetector in your computer's file browser.
+3. If old recording folders are still on the card, copy and delete them, as described in [After a study](after-a-study.md).
+
+**Result:** Only the files in the top folder of the card are left, and the card has room for the study.
 
 ## Make a short test recording
 
-**Before you start:** Unplug the USB cable.
+A one-minute recording shows that CoughDetector works before you take it to the horse.
 
-1. Start a recording: press the button once, release it, then press again within 5 seconds.
-2. Wait until the status light is pink.
-3. Wait one minute.
-4. Stop the recording: press the button once, release it, then press again within 5 seconds.
+1. Unplug the USB cable. CoughDetector turns off.
+2. Hold the button for 5–6 seconds to turn it on.
+3. Press the button once, then again within 5 seconds, to start a recording.
+4. Wait until the status light is pink, then wait one minute.
+5. Press the button once, then again within 5 seconds, to stop the recording.
 
-**Result:** The status light turns yellow while the device closes the recording, then green. A new recording folder is on the card.
+**Result:** The status light turns yellow while CoughDetector closes the recording, then green. A new recording folder is on the card.
 
-If the status light doesn't turn pink, see [Troubleshooting](troubleshooting.md).
+If the status light doesn't turn pink, see [Troubleshooting](troubleshooting.md#recording-problems).

@@ -7,13 +7,13 @@ Read [STYLE.md](STYLE.md) before you write.
 ## Layout
 
 - `coughdetector/`, `dustmonitor/`, `devicetool/`: `quick-start.md`, `manual/`, `data-reference.md` (devices only), `images/`.
-- `shared/`: chapters that are the same for both devices.
 - Each folder's `README.md` lists the manual chapters in order. That list is the PDF order. Update it when you add, remove or rename a chapter.
 - `templates/`: start new tasks, troubleshooting rows and log events here.
 
 ## Rules
 
-- Write each piece of text once. Shared text goes in `shared/`, tool steps in `devicetool/`. Only a Quick Start may repeat the clock steps.
+- Each device manual is complete on its own. Text both device manuals have is written in each, and changed in both in the same PR.
+- Tool steps are written once, in `devicetool/`, and the device manuals list those chapters. Only a Quick Start may repeat the clock steps.
 - Take facts from the current firmware and DeviceTool source. Don't guess. If unsure, ask in the PR.
 - Engineering detail (byte layouts, registers, test results) stays in the firmware repos.
 - The site is public: no full device UIDs, personal contacts or study details.

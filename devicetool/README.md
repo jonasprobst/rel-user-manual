@@ -17,4 +17,4 @@ The chapters in reading order. This list is also the order of the PDF.
 4. [Convert magnetic data](manual/convert-magnetic-data.md)
 5. [Update the firmware](manual/update-firmware.md)
 6. [Troubleshooting](manual/troubleshooting.md)
-7. [Glossary](../shared/glossary.md)
+7. [Glossary](manual/glossary.md)

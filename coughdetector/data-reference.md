@@ -10,7 +10,7 @@ This reference is for data analysts. It explains what CoughDetector records, how
 | `I0000000.WAV`, … | Motion: rotation and acceleration | WAV, 3,200 samples per second, 6 channels, 16-bit signed |
 | `G0000000.BIN`, … | Magnetic field, about 20 samples per second | Compact binary. [Convert it to CSV](../devicetool/manual/convert-magnetic-data.md). |
 | `GMETA00.JSN` | Magnetic sensor settings and timing | JSON |
-| `SESSION.LOG` | Settings, timing, counts and why the recording stopped | Text. See [Logs](../shared/logs.md). |
+| `SESSION.LOG` | Settings, timing, counts and why the recording stopped | Text. See [Logs](manual/your-data.md#logs). |
 
 Sound and motion files hold one hour each; the last one can be shorter. Magnetic files hold 72,000 samples each, also about one hour. Magnetic and sound files don't start at the same moment. Match them by their saved times, not by file number.
 
@@ -51,7 +51,7 @@ After conversion, the `magnetic_csv` folder holds one CSV file per magnetic file
 
 ## Timing
 
-Each recording has one start time in UTC. Sound sample number *n* is nominally *n* / 16,000 seconds after the first sample. Read [Timing and synchronisation](../shared/timing-and-sync.md) before you align recordings with other equipment.
+Each recording has one start time in UTC. Sound sample number *n* is nominally *n* / 16,000 seconds after the first sample. Read [Times and the device clock](manual/your-data.md#times-and-the-device-clock) before you align recordings with other equipment.
 
 Sound, motion and magnetic samples are not taken at exactly the same moment. The magnetic sensor has its own clock.
 
@@ -64,11 +64,11 @@ To get a more accurate sample rate, use the clock times of the first and last sa
 
 **Result:** The actual sound sample rate of this recording. The motion rate is one fifth of it.
 
-The clock times are accurate to a few tens of milliseconds. The device clock itself can drift; see [Timing and synchronisation](../shared/timing-and-sync.md).
+The clock times are accurate to a few tens of milliseconds. The device clock itself can drift; see [Times and the device clock](manual/your-data.md#times-and-the-device-clock).
 
 ## Events in the logs
 
-[Logs](../shared/logs.md) explains the log format and the fields in every entry. CoughDetector events use the fields `reason`, `d0`, `d1` and `d2`. Their meaning depends on the event:
+[Logs](manual/your-data.md#logs) explains the log format and the most common events. CoughDetector events use the fields `reason`, `d0`, `d1` and `d2`. Their meaning depends on the event:
 
 | Event | Meaning of the fields |
 |---|---|
@@ -110,4 +110,4 @@ motion <- readWave("I0000000.WAV", toWaveMC = TRUE)
 rotation_dps = double(motion(:, 1:3)) * 0.070;
 ```
 
-In a spreadsheet, open magnetic CSV files and logs with every column set to Text. [Convert magnetic data](../devicetool/manual/convert-magnetic-data.md) and [Logs](../shared/logs.md) show how.
+In a spreadsheet, open magnetic CSV files and logs with every column set to Text. [Convert magnetic data](../devicetool/manual/convert-magnetic-data.md) and [Open a log in a spreadsheet](manual/your-data.md#open-a-log-in-a-spreadsheet) show how.

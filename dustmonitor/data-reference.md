@@ -8,7 +8,7 @@ This reference is for data analysts. It explains what DustMonitor records, how t
 |---|---|---|
 | `P0000000.CSV`, … | Dust, from the dust sensor (Plantower PMS7003) | CSV, 21 columns, about one row per second |
 | `S0000000.CSV`, … | Temperature and humidity, from the Sensirion SHT40 | CSV, 16 columns, one row per second |
-| `SESSION.LOG` | Settings, timing, counts, hourly beeps and why the recording stopped | Text. See [Logs](../shared/logs.md). |
+| `SESSION.LOG` | Settings, timing, counts, hourly beeps and why the recording stopped | Text. See [Logs](manual/your-data.md#logs). |
 
 Both kinds of file start a new file every hour; the last one can be shorter. Row numbers continue from one file to the next. Copy all files in the folder.
 
@@ -73,11 +73,11 @@ Dust readings and temperature readings have their own timing. A row number or fi
 
 The device beeps (4 kHz) at the start of a recording and once an hour. Each beep has a `beep` entry in `SESSION.LOG` with its timing. You can use it to match DustMonitor with a camera or a sound recording, to within the time range in the log.
 
-Read [Timing and synchronisation](../shared/timing-and-sync.md) before you align recordings with other equipment.
+Read [Times and the device clock](manual/your-data.md#times-and-the-device-clock) before you align recordings with other equipment.
 
 ## Events in the logs
 
-[Logs](../shared/logs.md) explains the log format and the events both devices write. DustMonitor adds these fields:
+[Logs](manual/your-data.md#logs) explains the log format and the most common events. DustMonitor adds these fields:
 
 | Event | Fields |
 |---|---|
