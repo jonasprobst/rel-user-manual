@@ -1,53 +1,55 @@
 # Recording
 
-A recording runs until you stop it, the battery runs low or the SD card is full. A typical recording runs for 72 hours.
+A typical recording runs for 72 hours. CoughDetector records until you stop it, or until the battery runs low or the SD card is full.
+
+Before you fit the device, charge it and set its clock, as described in [Before a study](before-a-study.md).
 
 ## Fit the device on the horse
 
-**Before you start:** Charge the device and set its clock, as described in [Before a study](before-a-study.md).
+CoughDetector sits on its collar around the horse's neck, over the trachea. The collar comes with the device.
 
 1. Attach CoughDetector to the collar.
 2. Put the collar around the horse's neck, with the device over the trachea.
-3. Make sure the microphone opening on the top faces outwards and is not covered.
-4. Tighten the collar so the device can't slip, but doesn't press.
-5. Check that nothing rubs on the horse's skin.
+3. Tighten the collar so the device can't slip, but doesn't press.
+4. Check that nothing rubs on the horse's skin, and that the microphone opening on top is not covered.
 
-**Result:** The device sits firmly over the trachea.
+**Result:** The device sits firmly over the trachea. It needs no further checks during the recording.
 
 ## Start a recording
 
+CoughDetector is off after charging. Hold the button for 5–6 seconds, then release it. The status light turns green.
+
+If the status light flashes red briefly first, the device clock is not set. The device would still record, but with wrong dates and times. [Set the clock](../../devicetool/manual/set-the-clock.md) before you go on.
+
+To start the recording:
+
 1. Press the button once. The lights turn on.
-2. Release the button, then press it again within 5 seconds.
+2. Press it again within 5 seconds.
 
-**Result:** The status light turns yellow, then pink. The device is recording.
+**Result:** The status light turns yellow while CoughDetector prepares the recording, then pink. Pink means it is recording.
 
-After 5 seconds, the lights turn off to save power. The recording continues.
+After 5 seconds, the lights go out to save battery. The recording carries on.
 
-## Check that the device is recording
+## During the recording
 
-1. Press the button once.
+To see whether CoughDetector is still recording, press the button once. A pink status light means it is. A single press only shows the status, and never stops a recording.
 
-**Result:** The status light is pink.
-
-Pressing once only shows the status. It doesn't stop the recording.
+> **Caution:** Don't connect a USB cable during a recording. CoughDetector doesn't charge while it records. When you unplug the cable, the recording stops and the device turns off.
 
 ## Stop a recording
 
-1. Press the button once. The lights turn on.
-2. Release the button, then press it again within 5 seconds.
+Stop the recording the same way you started it: press the button once, then again within 5 seconds. If the lights are still on from an earlier press, one press is enough.
 
-**Result:** The status light turns yellow while the device closes the recording, then green.
-
-> **Caution:** Don't connect a USB cable during a recording. When you unplug it again, the recording stops and the device turns off.
+The status light turns yellow while CoughDetector closes the recording, then green. The recording is now complete. [After a study](after-a-study.md) explains how to copy it to your computer.
 
 ## When a recording stops by itself
 
-| Why | What happens |
+| Why it stops | What CoughDetector does |
 |---|---|
-| The battery is low (10% or less) | The device closes the recording and turns off. |
-| The SD card is full | The device closes the recording. |
-| A USB cable was unplugged | The device closes the recording and turns off. |
+| The battery is at 10% or less. | Closes the recording and turns off. |
+| The SD card is full. | Closes the recording. |
+| A USB cable was unplugged. | Closes the recording and turns off. |
 
-The device never restarts a recording by itself. To record again, charge the device if needed and start a new recording. It goes into a new recording folder.
+CoughDetector never restarts a recording by itself. To record again, charge it if needed and start a new recording, which goes into a new recording folder. A recording doesn't start when the battery is below 15%.
 
-A recording doesn't start when the battery is below 15%. Charge the device first.
+The `session_stop` entry in the recording's `SESSION.LOG` shows why a recording stopped. See [Logs](../../shared/logs.md).
