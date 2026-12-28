@@ -23,7 +23,7 @@ import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 FOLDERS = ["coughdetector", "dustmonitor", "devicetool"]
-SITE_DIRS = ["shared"] + FOLDERS  # plus the top-level README.md
+SITE_DIRS = FOLDERS  # plus the top-level README.md
 SITE_URL = os.environ.get("SITE_URL", "https://jonasprobst.github.io/rel-user-manual/")
 LINK = re.compile(r'(!?)\[([^\]]*)\]\(([^)\s]+)((?:\s+"[^"]*")?)\)')
 SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:", re.I)

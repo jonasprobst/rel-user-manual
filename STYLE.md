@@ -36,7 +36,7 @@
 
 ### Both devices
 
-- Each device manual is complete on its own and names its device. Don't write "your device".
+- Each device manual is complete on its own and names its device: "CoughDetector", not "your device". DeviceTool chapters cover both devices, so there "the device" is right.
 - When you change text that both device manuals have, change it in both, in the same PR.
 
 ### Facts and format

@@ -82,7 +82,7 @@ After the study, usually 72 hours:
 | Red, staying on | A fault. Contact the maintainer. |
 | Off | The lights are asleep. Press once. |
 
-The battery lights count up from the button: each is about 20% of a full charge. [Buttons and lights](../shared/buttons-and-lights.md) has the full list.
+The battery lights count up from the button: each is about 20% of a full charge. [Overview](manual/overview.md#the-button) has the full list.
 
 ## Common problems
 
@@ -102,4 +102,4 @@ More problems and solutions: [Troubleshooting](manual/troubleshooting.md).
 
 This guide matches DeviceTool 0.4.0 and the CoughDetector firmware in it (December 2026).
 
-For help, contact the maintainer: [jonasprobst on GitHub](https://github.com/jonasprobst). Send the device ID, what happened, and the log files listed in [Getting help](manual/maintenance.md#getting-help).
+For help, contact the maintainer: [jonasprobst on GitHub](https://github.com/jonasprobst). Send the device ID, what happened, and the log files listed in [Get help](manual/troubleshooting.md#get-help).
