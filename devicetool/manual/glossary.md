@@ -16,7 +16,7 @@
 : The software inside a device.
 
 **Maintainer**
-: The person who looks after the devices and this documentation. Contact them for help and firmware updates.
+: The person who looks after the devices. Contact them for help and firmware updates.
 
 **Recording folder**
 : The folder on the SD card that holds one recording. The magnetic converter works on a CoughDetector recording folder.

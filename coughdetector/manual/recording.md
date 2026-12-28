@@ -8,6 +8,8 @@ Before you fit CoughDetector, charge it and set its clock, as described in [Befo
 
 CoughDetector sits on its collar around the horse's neck, over the trachea. The collar comes with the device.
 
+**Before you start:** Check that CoughDetector is undamaged, cold and doesn't smell, as described in [Check CoughDetector before and after wear](care-and-maintenance.md#check-coughdetector-before-and-after-wear).
+
 1. Attach CoughDetector to the collar.
 2. Put the collar around the horse's neck, with the device over the trachea.
 3. Tighten the collar so the device can't slip, but doesn't press.
@@ -40,7 +42,9 @@ To see whether CoughDetector is still recording, press the button once. A pink s
 
 Stop the recording the same way you started it: press the button once, then again within 5 seconds. If the lights are still on from an earlier press, one press is enough.
 
-The status light turns yellow while CoughDetector closes the recording, then green. The recording is now complete. [After a study](after-a-study.md) explains how to copy it to your computer.
+The status light turns yellow while CoughDetector closes the recording, then green. The recording is now complete.
+
+When you take CoughDetector off the horse, check it, as described in [Check CoughDetector before and after wear](care-and-maintenance.md#check-coughdetector-before-and-after-wear). [After a study](after-a-study.md) explains how to copy the recording to your computer.
 
 ## When a recording stops by itself
 

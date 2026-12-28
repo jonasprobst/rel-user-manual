@@ -35,4 +35,4 @@ Delete only recording folders. The files in the top folder of the card stay ther
 
 ## Put CoughDetector away
 
-Clean CoughDetector, as described in [Care and maintenance](care-and-maintenance.md#cleaning). Charge it if the next study is soon. For longer storage, see [Storage](care-and-maintenance.md#storage).
+Clean CoughDetector, as described in [Care and maintenance](care-and-maintenance.md#cleaning). Charge it if the next study is soon. For longer storage, see [Store and carry CoughDetector](care-and-maintenance.md#store-and-carry-coughdetector).

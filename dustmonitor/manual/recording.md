@@ -8,6 +8,8 @@ Before you put on the halter, charge DustMonitor and set its clock, as described
 
 DustMonitor is fixed to the left side of the halter. Its air inlet, the round opening on the short end, takes in the air the horse breathes.
 
+**Before you start:** Check that DustMonitor is undamaged, cold and doesn't smell, as described in [Check DustMonitor before and after wear](care-and-maintenance.md#check-dustmonitor-before-and-after-wear).
+
 1. Put the halter on the horse.
 2. Check that the air inlet faces the horse's nostril.
 3. Check that the air inlet and the air outlet on the long side are free.
@@ -41,7 +43,9 @@ DustMonitor beeps once an hour while it records. Stable staff and horse owners m
 
 Stop the recording the same way you started it: press the button once, then again within 5 seconds. If the lights are still on from an earlier press, one press is enough.
 
-The status light turns yellow while DustMonitor closes the recording, then green. The recording is now complete. [After a study](after-a-study.md) explains how to copy it to your computer.
+The status light turns yellow while DustMonitor closes the recording, then green. The recording is now complete.
+
+When you take the halter off the horse, check DustMonitor, as described in [Check DustMonitor before and after wear](care-and-maintenance.md#check-dustmonitor-before-and-after-wear). [After a study](after-a-study.md) explains how to copy the recording to your computer.
 
 ## When a recording stops by itself
 

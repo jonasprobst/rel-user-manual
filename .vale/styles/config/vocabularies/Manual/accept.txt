@@ -14,3 +14,7 @@ Plantower
 Sensirion
 Calc
 jonasprobst
+janusnaefus
+Molicel
+mAh
+Wh

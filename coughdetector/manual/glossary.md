@@ -6,6 +6,9 @@
 **BOOT**
 : The name DeviceTool and CoughDetector's own texts use for the update button.
 
+**Charging point**
+: The place in a lab or office where you charge CoughDetector, with a non-combustible surface and a smoke detector. The maintainer shows it to you at handover.
+
 **Chunk**
 : One file of a recording. A long recording is split into files of up to one hour each.
 
@@ -22,7 +25,7 @@
 : The software inside CoughDetector.
 
 **Maintainer**
-: The person who looks after the devices and this documentation. Contact them for help, spare SD cards and firmware updates.
+: The person who looks after the devices. Contact them for help, spare SD cards and firmware updates.
 
 **MTP**
 : The way a computer shows CoughDetector's files over USB, the same way it shows a phone's photos.
@@ -41,6 +44,9 @@
 
 **Session**
 : The technical name of a recording, used in log files such as `SESSION.LOG`.
+
+**Suspect device**
+: A device that shows signs of possible battery damage. See [Put a suspect device aside](care-and-maintenance.md#put-a-suspect-device-aside).
 
 **Status light**
 : The light next to the button that shows what CoughDetector is doing. See [The status light](overview.md#the-status-light).

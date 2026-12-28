@@ -8,34 +8,29 @@ You need: CoughDetector, the collar, the USB-C cable, the power adapter, and a W
 
 Open only the USB-C cover. Only the maintainer opens the SD card cover.
 
+> **Warning:** CoughDetector runs on lithium-ion cells. If it gets hot, smells, hisses, swells or smokes, follow the emergency card. [Battery safety](manual/care-and-maintenance.md#battery-safety) has the rules for handling it.
+
 ## 1. Charge the device
 
-1. Open the USB-C cover and connect the device to the power adapter.
-2. Wait until all five battery lights are green.
-3. Unplug the cable and close the USB-C cover.
+1. At the charging point, open the USB-C cover and connect the device to the power adapter from the kit.
+2. Stay with it until all five battery lights are green.
+3. Unplug the cable, close the USB-C cover, and write the charge on the charging sheet.
 
-**Result:** The device is fully charged and turns off.
+**Result:** The device is fully charged.
 
 ## 2. Set the clock
 
-**Before you start:** Check that your computer's date and time are correct.
+Set the device clock with DeviceTool's clock program, as described in [Set the clock](../devicetool/manual/set-the-clock.md). Then unplug the cable and close the USB-C cover.
 
-1. Connect the device to your computer with the USB-C cable.
-2. In DeviceTool, open the `clock` folder and start the program:
-   - Windows: open `detector-clock.exe`.
-   - Linux: run `sh ./detector-clock.sh`.
-3. Type `SET` and press Enter.
-4. Wait for **PASS**, then press any key to close the program.
-5. Unplug the cable and close the USB-C cover.
-
-**Result:** The device clock is set to UTC.
+**Result:** The program shows **PASS**, and the device clock is set to UTC.
 
 ## 3. Fit the collar
 
-1. Attach CoughDetector to the collar.
-2. Put the collar around the horse's neck, with the device over the trachea.
-3. Check that the microphone opening on top faces outwards and is free.
-4. Tighten the collar so the device can't move, without pressing.
+1. Check that the device is undamaged and doesn't smell.
+2. Attach CoughDetector to the collar.
+3. Put the collar around the horse's neck, with the device over the trachea.
+4. Check that the microphone opening on top is not covered.
+5. Tighten the collar so the device can't move, without pressing.
 
 **Result:** The device sits firmly over the trachea and doesn't rub.
 
@@ -46,13 +41,9 @@ Open only the USB-C cover. Only the maintainer opens the SD card cover.
 
 **Result:** The status light turns yellow, then pink. The device is recording. After 5 seconds the lights turn off; the recording continues.
 
-## 5. Check that it records
+> **Note:** To check later that it still records, press the button once. A pink status light means it is recording. One press only shows the status.
 
-1. Press the button once.
-
-**Result:** The status light is pink. One press only shows the status.
-
-## 6. Stop the recording
+## 5. Stop the recording
 
 After the study, usually 72 hours:
 
@@ -60,13 +51,12 @@ After the study, usually 72 hours:
 
 **Result:** The status light turns yellow, then green. The recording is closed.
 
-## 7. Copy the data
+## 6. Copy the data
 
-1. Check the clock first: in the `clock` folder, run `detector-clock.exe --status` (Windows) or `sh ./detector-clock.sh --status` (Linux). Write down the **Clock difference**.
-2. Connect the device to your computer and wait until the status light is blue.
-3. Copy the whole recording folder, for example `C_001_20261218_213045_20261028_00`, to your computer.
+1. Connect the device to your computer and wait until the status light is blue.
+2. Check the clock without setting it, as described in [Set the clock](../devicetool/manual/set-the-clock.md#check-the-clock-without-setting-it). Write down the **Clock difference**.
+3. Copy the whole recording folder, for example `C_001_20261218_213045_20261028_00`, to your computer, as described in [Copy the recordings](manual/after-a-study.md#copy-the-recordings).
 4. Eject the device, unplug the cable and close the USB-C cover.
-5. Charge the device for the next study.
 
 **Result:** The recording is on your computer. To free the SD card, see [After a study](manual/after-a-study.md).
 
@@ -102,4 +92,4 @@ More problems and solutions: [Troubleshooting](manual/troubleshooting.md).
 
 This guide matches DeviceTool 0.4.0 and the CoughDetector firmware in it (December 2026).
 
-For help, contact the maintainer: [jonasprobst on GitHub](https://github.com/jonasprobst). Send the device ID, what happened, and the log files listed in [Get help](manual/troubleshooting.md#get-help).
+For help, contact the maintainer: [janusnaefus on GitHub](https://github.com/janusnaefus). Send the device ID, what happened, and the log files listed in [Get help](manual/troubleshooting.md#get-help).
