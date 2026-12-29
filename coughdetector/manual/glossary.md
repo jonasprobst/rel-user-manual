@@ -34,7 +34,7 @@
 : The way a computer shows CoughDetector's files over USB, the same way it shows a phone's photos.
 
 **Recording**
-: Everything CoughDetector records between starting and stopping. Each recording gets its own recording folder.
+: Everything CoughDetector records between starting and stopping, on one horse, for up to 72 hours. Each recording gets its own recording folder. You charge CoughDetector and set its clock before every recording, and copy the data after it.
 
 **Recording folder**
 : The folder on the SD card that holds one recording, with its data files and its `SESSION.LOG`.
@@ -46,13 +46,16 @@
 : The memory card inside CoughDetector that stores the recordings. Only the maintainer takes it out.
 
 **Session**
-: The technical name of a recording, used in log files such as `SESSION.LOG`.
-
-**Suspect device**
-: A device that shows signs of possible battery damage. See [Put a suspect device aside](care-and-maintenance.md#put-a-suspect-device-aside).
+: The firmware's name for a recording. It appears only in log files and entries, such as `SESSION.LOG` and `session_start`.
 
 **Status light**
 : The light next to the main button that shows what CoughDetector is doing. See [The status light](overview.md#the-status-light).
+
+**Study**
+: The research project the devices are used in, with its own protocol and approvals. Study staff are the people who use the devices in it. A study can include many recordings.
+
+**Suspect device**
+: A device that shows signs of possible battery damage. See [Put a suspect device aside](care-and-maintenance.md#put-a-suspect-device-aside).
 
 **UID**
 : A long factory number that identifies the device's processor. It appears in the logs. You only need it for support.

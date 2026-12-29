@@ -29,7 +29,7 @@ On Linux, if the program can't access the device, ask your administrator for acc
 
 | Folder | Use it to | See |
 |---|---|---|
-| `clock` | Set the device clock before a study, and check it after | [Set the clock](manual/set-the-clock.md) |
+| `clock` | Set the device clock before a recording, and check it after | [Set the clock](manual/set-the-clock.md) |
 | `magnetic-csv` | Convert CoughDetector magnetic data to CSV | [Convert magnetic data](manual/convert-magnetic-data.md) |
 | `firmware` | Install new firmware, when the maintainer asks you to | [Update the firmware](manual/update-firmware.md) |
 

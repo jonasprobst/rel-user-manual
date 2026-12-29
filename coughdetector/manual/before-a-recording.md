@@ -1,10 +1,10 @@
-# Before a study
+# Before a recording
 
-Prepare CoughDetector the day before a study, so it is ready when you fit it:
+Prepare CoughDetector the day before a recording, so it is ready when you fit it:
 
 1. Charge it.
 2. [Set its clock](../../devicetool/manual/set-the-clock.md).
-3. Check that the SD card has room for the study.
+3. Check that the SD card has room for the recording.
 4. Make a short test recording.
 
 ## Charge CoughDetector
@@ -32,13 +32,13 @@ CoughDetector also stops charging when its batteries are too warm or too cold, t
 
 ## Check that the SD card has room
 
-A 72-hour recording needs about 27 GB. An SD card with no old recordings on it has room for two studies.
+A 72-hour recording needs about 27 GB. An SD card with no old recordings on it has room for two of them.
 
 1. Connect CoughDetector to your computer with the USB-C cable.
 2. Open CoughDetector in your computer's file browser.
-3. If old recording folders are still on the card, copy and delete them, as described in [After a study](after-a-study.md).
+3. If old recording folders are still on the card, copy and delete them, as described in [After a recording](after-a-recording.md).
 
-**Result:** Only the files in the top folder of the card are left, and the card has room for the study.
+**Result:** Only the files in the top folder of the card are left, and the card has room for the recording.
 
 ## Make a short test recording
 

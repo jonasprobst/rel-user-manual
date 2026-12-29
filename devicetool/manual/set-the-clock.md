@@ -1,6 +1,6 @@
 # Set the clock
 
-Set the device clock before every study. Check it after every study. The same program works for CoughDetector and DustMonitor.
+Set the device clock before every recording. Check it after every recording. The same program works for CoughDetector and DustMonitor.
 
 Connecting the device to a computer doesn't set its clock. You need DeviceTool's clock program.
 
@@ -24,7 +24,7 @@ Connecting the device to a computer doesn't set its clock. You need DeviceTool's
 
 ## Check the clock without setting it
 
-Do this after a study, before you set the clock again. The clock difference tells analysts how far the clock drifted.
+Do this after a recording, before you set the clock again. The clock difference tells analysts how far the clock drifted.
 
 1. Connect the device to your computer with the USB-C cable.
 2. Open a command window in the `clock` folder:
