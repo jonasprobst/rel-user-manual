@@ -60,7 +60,7 @@ Use the words the reader sees and says: the label on the device or screen, other
 | SD card, or card ("microSD" only in specifications) | SD-card, sd card, memory card |
 | device clock | UTC clock, RTC |
 | device ID (for example `C_001`) | unit ID, serial, device name |
-| recording (one start to stop on a horse, up to 72 hours), recording folder | session, session folder, study (for one recording) |
+| recording (one start to stop on a horse), recording folder | session, session folder, study (for one recording) |
 | study (only the research project), study staff | |
 | maintainer | developer, support team |
 

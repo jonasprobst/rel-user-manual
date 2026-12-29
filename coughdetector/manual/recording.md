@@ -1,6 +1,6 @@
 # Recording
 
-A typical recording runs for 72 hours. CoughDetector records until you stop it, or until the battery runs low or the SD card is full.
+Your study decides how long a recording runs. CoughDetector records until you stop it, or until the battery runs low or the SD card is full. The battery is designed to last up to about 72 hours on a full charge. This is not measured yet.
 
 Before you fit CoughDetector, charge it and set its clock, as described in [Before a recording](before-a-recording.md).
 

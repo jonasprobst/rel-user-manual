@@ -1,6 +1,6 @@
 # Overview
 
-CoughDetector records sound and movement to detect coughing in horses. It sits on a collar around the horse's neck, over the trachea. Study staff fit it, start and stop the recordings, and copy the data. A typical recording can run up to 72 hours.
+CoughDetector records sound and movement to detect coughing in horses. It sits on a collar around the horse's neck, over the trachea. Study staff fit it, start and stop the recordings, and copy the data. The battery is designed to last up to about 72 hours on a full charge.
 
 ## What's in the box
 

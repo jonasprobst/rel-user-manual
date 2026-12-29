@@ -34,7 +34,7 @@
 : The way a computer shows CoughDetector's files over USB, the same way it shows a phone's photos.
 
 **Recording**
-: Everything CoughDetector records between starting and stopping, on one horse, for up to 72 hours. Each recording gets its own recording folder. You charge CoughDetector and set its clock before every recording, and copy the data after it.
+: Everything CoughDetector records between starting and stopping, on one horse. Each recording gets its own recording folder. You charge CoughDetector and set its clock before every recording, and copy the data after it.
 
 **Recording folder**
 : The folder on the SD card that holds one recording, with its data files and its `SESSION.LOG`.

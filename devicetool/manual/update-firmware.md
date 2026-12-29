@@ -12,8 +12,8 @@ Each firmware package is made for one device. The `firmware` folder of DeviceToo
 - Find the folder with your device's ID in DeviceTool's `firmware` folder.
 - Have a pin ready for the update button (BOOT on screen).
 
-1. Connect the device to your computer with the USB-C cable.
-2. Open the USB-C cover. Press the update button once with the pin, then release it.
+1. Open the device's USB-C cover, and connect it to your computer.
+2. Press the update button once with the pin, then release it.
 3. In your device's firmware folder, start the updater:
    - Windows: open `detector-update.exe`.
    - Linux: run `sh ./detector-update.sh`.

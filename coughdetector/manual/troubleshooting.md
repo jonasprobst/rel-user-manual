@@ -17,7 +17,7 @@ Find what you see in the left column. If nothing here helps, [get help](#get-hel
 
 | What you see | Likely cause | What to do |
 |---|---|---|
-| A recording doesn't start. | The battery is below 15%, or the SD card is full. | [Charge CoughDetector](before-a-recording.md#charge-coughdetector), or [free the SD card](after-a-recording.md#free-the-sd-card). |
+| A recording doesn't start. | The battery is below 15%, or the SD card is full. | [Charge CoughDetector](before-a-recording.md#charge-coughdetector), or [delete old recordings from the card](after-a-recording.md#delete-the-recordings-from-the-card). |
 | A recording stopped early. | The battery ran low, the card was full, or a USB cable was unplugged. | Check the battery lights. `session_stop` in `SESSION.LOG` shows why it stopped. |
 | After a restart, a new recording folder appears. | The previous recording was interrupted. CoughDetector never continues it. | Keep both folders. Start a new recording if needed. |
 
