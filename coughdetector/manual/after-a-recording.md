@@ -1,47 +1,56 @@
 # After a recording
 
-After a recording, check the device clock, copy the recordings to your computer, and then delete them from the SD card. Do it in this order, while CoughDetector stays connected to your computer.
+After a recording, do these tasks in this sequence:
 
-## Check the clock
+1. Do a check of the device clock.
+2. Copy the recordings to your computer.
+3. Delete the recordings from the SD card.
 
-Analysts need to know how far the device clock drifted during the recording, to correct the times. Check it before you set the clock again, because setting it removes the difference.
+Keep CoughDetector connected to your computer until you complete the three tasks.
+
+## Do a check of the clock
+
+The device clock can become some seconds fast or slow during a recording. Analysts use the clock difference to correct the times. When you set the clock, you remove this difference. Thus, do the check before you set the clock again.
 
 **Before you start:** Stop the recording.
 
-1. Open the USB-C cover, and connect CoughDetector to your computer.
-2. Wait until the status light is blue.
-3. Run the clock check, as described in [Check the clock without setting it](../../devicetool/manual/set-the-clock.md#check-the-clock-without-setting-it).
-4. Write down the clock difference it shows, with the device ID and the date.
+1. Open the USB-C cover.
+2. Connect CoughDetector to your computer.
+3. Wait until the status light is blue.
+4. Do the check of the clock. Refer to [Check the clock without setting it](../../devicetool/manual/set-the-clock.md#check-the-clock-without-setting-it).
+5. Record the clock difference, the device ID, and the date.
 
-**Result:** You have the clock difference for this recording. Pass it on with the recordings. Leave CoughDetector connected, and copy the recordings next.
+**Result:** You have the clock difference for this recording. Send it to the analysts with the recordings. Keep CoughDetector connected, and copy the recordings.
 
 ## Copy the recordings
 
-**Before you start:** CoughDetector is connected to your computer, and the status light is blue, as in [Check the clock](#check-the-clock).
+**Before you start:** Make sure that CoughDetector is connected to your computer and that the status light is blue. Refer to [Do a check of the clock](#do-a-check-of-the-clock).
 
-1. Open CoughDetector in your computer's file browser.
+1. Open CoughDetector in the file browser of your computer.
 2. Copy the recording folders to your computer.
-3. Open the copied folders on your computer, and check that they have the same files as on CoughDetector.
+3. Open the copied folders on your computer.
+4. Make sure that the copied folders contain the same files as the folders on CoughDetector.
 
-**Result:** The recordings are on your computer. Leave CoughDetector connected, and delete the recordings from the card next.
+**Result:** The recordings are on your computer. Keep CoughDetector connected, and delete the recordings from the card.
 
-Copy whole recording folders, and don't rename files or folders. The names tell analysts which device made the recording and when. [Your data](your-data.md) explains what is in the folders.
+Copy full recording folders. Do not change the names of files or folders. The names tell analysts which device made the recording, and when. For more information about the folders, refer to [Your data](your-data.md).
 
 ## Delete the recordings from the card
 
-The SD card has room for about two 72-hour recordings, so delete them from CoughDetector once they are safe on your computer.
+The SD card has space for approximately two 72-hour recordings. Thus, delete the recordings from CoughDetector after you copy them.
 
-> **Caution:** Deleting is permanent. The files don't go to the trash or recycle bin, and you can't get them back. Delete only recording folders that you have copied and checked.
+> **Caution:** Delete only the recording folders that you copied and examined. When you delete a folder, the data loss is permanent. The files do not go to the trash or the recycle bin.
 
 1. In your file browser, select the recording folders on CoughDetector that you copied.
-2. Delete them, and confirm when your computer asks.
-3. Eject CoughDetector in your computer's file browser.
-4. Unplug the cable and close the USB-C cover.
+2. Delete the folders. If your computer shows a confirmation message, accept it.
+3. Eject CoughDetector in the file browser of your computer.
+4. Disconnect the cable. CoughDetector stops.
+5. Close the USB-C cover.
 
-**Result:** The card has room for the next recording. CoughDetector turns off when you unplug it.
+**Result:** The card has space for the next recording.
 
-Delete only recording folders. The files in the top folder of the card stay there.
+Delete only recording folders. Do not delete the files in the top folder of the card.
 
-## Put CoughDetector away
+## Prepare CoughDetector for storage
 
-Clean CoughDetector, as described in [Care and maintenance](care-and-maintenance.md#cleaning). Charge it if the next recording is soon. For longer storage, see [Store and carry CoughDetector](care-and-maintenance.md#store-and-carry-coughdetector).
+Clean CoughDetector. Refer to [Cleaning](care-and-maintenance.md#cleaning). If the next recording is in a short time, charge CoughDetector. If you will keep CoughDetector in storage for a long time, refer to [Storage and transport](care-and-maintenance.md#storage-and-transport).

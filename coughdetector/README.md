@@ -20,7 +20,7 @@ The chapters in reading order. This list is also the order of the PDF.
 6. [Your data](manual/your-data.md)
 7. [Convert magnetic data](../devicetool/manual/convert-magnetic-data.md)
 8. [Troubleshooting](manual/troubleshooting.md)
-9. [Care and maintenance](manual/care-and-maintenance.md)
+9. [Safety and maintenance](manual/care-and-maintenance.md)
 10. [Update the firmware](../devicetool/manual/update-firmware.md)
 11. [Specifications](manual/specifications.md)
 12. [Glossary](manual/glossary.md)

@@ -1,56 +1,67 @@
 # Before a recording
 
-Prepare CoughDetector the day before a recording, so it is ready when you fit it:
+Prepare CoughDetector one day before a recording. Then, you can use it immediately at the horse. Do these tasks:
 
-1. Charge it.
-2. [Set its clock](../../devicetool/manual/set-the-clock.md).
-3. Check that the SD card has room for the recording.
+1. Charge CoughDetector.
+2. [Set the clock](../../devicetool/manual/set-the-clock.md).
+3. Make sure that the SD card has sufficient space.
 4. Make a short test recording.
 
 ## Charge CoughDetector
 
-> **Warning:** Charge CoughDetector only at the charging point, with the power adapter from the kit, and stay while it charges. Never charge a damaged device. [Charge safely](care-and-maintenance.md#charge-safely) has all the rules.
+> **Warning:** Charge CoughDetector only at the charging point, with the power adapter from the kit. Stay with CoughDetector while it charges. Do not charge a damaged device. A damaged or incorrectly charged cell can cause a fire. Before you start, read [Charge safely](care-and-maintenance.md#charge-safely).
 
-**Before you start:** Stop any recording. CoughDetector doesn't charge while it records.
+**Before you start:** If a recording is in progress, stop it. CoughDetector does not charge during a recording.
 
-1. Open the USB-C cover, and connect CoughDetector to the power adapter from the kit.
-2. Wait until all five battery lights are green.
-3. Unplug the cable and close the USB-C cover.
+1. Open the USB-C cover.
+2. Connect CoughDetector to the power adapter from the kit.
+3. Wait until all five battery lights are green.
+4. Disconnect the cable.
+5. Close the USB-C cover.
 
-**Result:** CoughDetector is fully charged. It turns off when you unplug the cable.
+**Result:** CoughDetector is fully charged. When you disconnect the cable, CoughDetector stops.
 
-While the cable is connected, the status light is blue, and the battery lights show the progress:
+While the cable is connected, the status light is blue. The battery lights show these conditions:
 
-| Battery lights | Meaning |
+| Battery lights | Condition |
 |---|---|
-| White, and the next one pulsing | Charging. The white lights are already charged. Faster pulsing means faster charging. |
-| A steady, dim light | Charging very slowly or not at all. This is normal when the battery is almost full. |
-| All five green | Fully charged. |
-| All five yellow, pulsing | Charging, but CoughDetector doesn't know the charge level yet. |
+| White, and the next light flashes | CoughDetector charges. The white lights show the charge at this time. When the next light flashes faster, CoughDetector charges faster. |
+| A dim light that does not flash | CoughDetector charges very slowly, or does not charge. This is usual when the battery is almost full. |
+| All five lights are green | CoughDetector is fully charged. |
+| All five lights are yellow and flash | CoughDetector charges, but does not know the battery level at this time. |
 
-CoughDetector also stops charging when its batteries are too warm or too cold, to protect them. Charge it at 10–30 °C. If it still doesn't charge, see [Troubleshooting](troubleshooting.md#charging-and-computer-problems).
+To prevent damage, CoughDetector also stops the charge when its battery is too warm or too cold. Charge CoughDetector at 10–30 °C. If it does not charge at this temperature, refer to [Troubleshooting](troubleshooting.md#charge-and-computer-problems).
 
-## Check that the SD card has room
+## Make sure that the SD card has sufficient space
 
-A 72-hour recording needs about 27 GB. An SD card with no old recordings on it has room for two of them.
+A 72-hour recording uses approximately 27 GB. An SD card that contains no previous recordings has space for two 72-hour recordings.
 
-1. Open the USB-C cover, and connect CoughDetector to your computer.
-2. Wait until the status light is blue.
-3. Open CoughDetector in your computer's file browser.
-4. If old recording folders are still on the card, copy and delete them, as described in [After a recording](after-a-recording.md).
+1. Open the USB-C cover.
+2. Connect CoughDetector to your computer.
+3. Wait until the status light is blue.
+4. Open CoughDetector in the file browser of your computer.
+5. If there are previous recording folders on the card, copy and delete them. Refer to [After a recording](after-a-recording.md).
 
-**Result:** Only the files in the top folder of the card are left, and the card has room for the recording.
+**Result:** The card contains only the files in the top folder, and has sufficient space for the recording.
 
 ## Make a short test recording
 
-A one-minute recording shows that CoughDetector works before you take it to the horse.
+Before you go to the horse, make a recording of one minute. This test shows that CoughDetector operates correctly.
 
-1. Eject CoughDetector in your computer's file browser, unplug the cable and close the USB-C cover. CoughDetector turns off.
-2. Hold the main button for 5–6 seconds to turn it on.
-3. Press the main button once, then again within 5 seconds, to start a recording.
-4. Wait until the status light is pink, then wait one minute.
-5. Press the main button once, then again within 5 seconds, to stop the recording.
+Prepare CoughDetector:
 
-**Result:** The status light turns yellow while CoughDetector closes the recording, then green. A new recording folder is on the card.
+1. Eject CoughDetector in the file browser of your computer.
+2. Disconnect the cable. CoughDetector stops.
+3. Close the USB-C cover.
 
-If the status light doesn't turn pink, see [Troubleshooting](troubleshooting.md#recording-problems).
+Make the recording:
+
+1. To start CoughDetector, push and hold the main button for 5–6 seconds.
+2. Push the main button one time. In less than 5 seconds, push it again. The recording starts.
+3. Wait until the status light is pink.
+4. Wait for one minute.
+5. Push the main button one time. In less than 5 seconds, push it again. The recording stops.
+
+**Result:** The status light is yellow while CoughDetector closes the recording. Then, it becomes green. A new recording folder is on the card.
+
+If the status light does not become pink, refer to [Troubleshooting](troubleshooting.md#recording-problems).

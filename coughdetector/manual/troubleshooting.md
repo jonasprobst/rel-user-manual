@@ -1,44 +1,46 @@
 # Troubleshooting
 
-Find what you see in the left column. If nothing here helps, [get help](#get-help).
+Find your problem in the first column. If you cannot find a solution here, [contact the maintainer](#contact-the-maintainer).
 
 ## Device problems
 
-| What you see | Likely cause | What to do |
+| Problem | Possible cause | Solution |
 |---|---|---|
-| The lights stay off when you press the main button. | CoughDetector is off, or the battery is empty. | Hold the main button for 5–6 seconds. If nothing happens, [charge it](before-a-recording.md#charge-coughdetector). If it still won't turn on, it is a [suspect device](care-and-maintenance.md#put-a-suspect-device-aside). |
-| CoughDetector doesn't respond. | It is stuck. | Hold the main button for about 20 seconds, until it restarts. |
-| The status light flashes red briefly after you turn CoughDetector on. | The clock is not set. | [Set the clock](../../devicetool/manual/set-the-clock.md). CoughDetector can still record, but its times are wrong. |
-| The status light is red while you hold the main button. | A USB cable is connected. The main button doesn't work with USB. | Unplug the USB cable. |
-| The status light stays red. | A fault. | Don't delete anything, and [get help](#get-help). |
-| CoughDetector doesn't start after you pressed the update button by accident. | It is waiting for a firmware update. | Follow the steps in [The update button](overview.md#the-update-button). |
+| You push the main button, but the lights stay off. | CoughDetector is off, or the battery is empty. | Push and hold the main button for 5–6 seconds. If the lights stay off, [charge CoughDetector](before-a-recording.md#charge-coughdetector). If CoughDetector does not start after the charge, it is a [suspect device](care-and-maintenance.md#isolate-a-suspect-device). |
+| CoughDetector does not operate. | The operation of CoughDetector is blocked. | Push and hold the main button for approximately 20 seconds, until CoughDetector starts again. |
+| The status light flashes red after you start CoughDetector. | The clock is not set. | [Set the clock](../../devicetool/manual/set-the-clock.md). If you do not set the clock, CoughDetector can record, but the times are incorrect. |
+| The status light is red while you hold the main button. | A USB cable is connected. When a cable is connected, you cannot use the main button. | Disconnect the USB cable. |
+| The status light stays red. | CoughDetector has a malfunction. | Do not delete files. [Contact the maintainer](#contact-the-maintainer). |
+| CoughDetector does not start after you push the update button. | CoughDetector waits for a firmware update. | Do the procedure in [The update button](overview.md#the-update-button). |
 
 ## Recording problems
 
-| What you see | Likely cause | What to do |
+| Problem | Possible cause | Solution |
 |---|---|---|
-| A recording doesn't start. | The battery is below 15%, or the SD card is full. | [Charge CoughDetector](before-a-recording.md#charge-coughdetector), or [delete old recordings from the card](after-a-recording.md#delete-the-recordings-from-the-card). |
-| A recording stopped early. | The battery ran low, the card was full, or a USB cable was unplugged. | Check the battery lights. `session_stop` in `SESSION.LOG` shows why it stopped. |
-| After a restart, a new recording folder appears. | The previous recording was interrupted. CoughDetector never continues it. | Keep both folders. Start a new recording if needed. |
+| A recording does not start. | The battery charge is less than 15%, or the SD card is full. | [Charge CoughDetector](before-a-recording.md#charge-coughdetector), or [delete previous recordings from the card](after-a-recording.md#delete-the-recordings-from-the-card). |
+| A recording stopped before you stopped it. | The battery charge was low, the card was full, or you disconnected a USB cable. | Look at the battery lights. To find the cause, look at the `session_stop` entry in `SESSION.LOG`. |
+| After CoughDetector starts again, there is a new recording folder. | The previous recording stopped before it was completed. CoughDetector does not continue it. | Keep the two folders. If necessary, start a new recording. |
 
-## Charging and computer problems
+## Charge and computer problems
 
-| What you see | Likely cause | What to do |
+| Problem | Possible cause | Solution |
 |---|---|---|
-| CoughDetector doesn't charge. | The cable doesn't work, or the battery is too warm or too cold. | Try another USB-C cable, at 10–30 °C. If it still doesn't charge, it is a [suspect device](care-and-maintenance.md#put-a-suspect-device-aside). |
-| The computer doesn't show CoughDetector. | It is recording, or the cable only charges. | Stop the recording. Try another cable. |
-| All five battery lights are yellow. | CoughDetector doesn't know the charge level. | Charge it fully. |
+| CoughDetector does not charge. | The cable is defective, or the battery is too warm or too cold. | Try a different USB-C cable, at 10–30 °C. If CoughDetector does not charge, it is a [suspect device](care-and-maintenance.md#isolate-a-suspect-device). |
+| The computer does not show CoughDetector. | A recording is in progress, or the cable has no data connection. | Stop the recording. Try a different cable. |
+| All five battery lights are yellow. | CoughDetector does not know the battery level. | Charge CoughDetector fully. |
 
-For problems with the DeviceTool programs, see [DeviceTool troubleshooting](../../devicetool/manual/troubleshooting.md).
+For problems with the DeviceTool programs, refer to [DeviceTool troubleshooting](../../devicetool/manual/troubleshooting.md).
 
-## Get help
+## Contact the maintainer
 
-Contact the maintainer: [janusnaefus on GitHub](https://github.com/janusnaefus). Send:
+Contact the maintainer on GitHub: [janusnaefus](https://github.com/janusnaefus).
 
-- the device ID, for example `C_001`;
-- the firmware version, from the `boot` entry in `C_001_EVENTS.LOG`;
-- what happened and when;
-- the `C_001_EVENTS.LOG` file from the top folder of the card;
-- the `SESSION.LOG` file of the affected recording.
+> **Caution:** Do not send sound files or movement files. Keep these files, and send them only with a method that has the approval of your study.
 
-> **Caution:** Don't send sound or movement files. Keep them, and share them only in a way your study approves.
+Send this information:
+
+- The device ID, for example `C_001`
+- The firmware version, from the `boot` entry in `C_001_EVENTS.LOG`
+- A description of the problem, and the time when it occurred
+- The `C_001_EVENTS.LOG` file from the top folder of the card
+- The `SESSION.LOG` file of the related recording.

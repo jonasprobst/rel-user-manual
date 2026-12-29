@@ -1,95 +1,105 @@
 # CoughDetector Quick Start
 
-This guide takes you through one recording, from charging to copying the data. The [User Manual](README.md) has the details.
+This guide gives the steps for one recording, from the battery charge to the copy of the data. For more information, refer to the [User Manual](README.md).
 
 ![The parts of CoughDetector, seen from the top and from the front](images/CoughDetector-UI.png){width=100%}
 
-[The device](manual/overview.md#the-device) says what each part is for.
+For the function of each part, refer to [The device](manual/overview.md#the-device).
 
-You need: CoughDetector, the collar, the USB-C cable, the power adapter, and a Windows or Linux computer with [DeviceTool](../devicetool/quick-start.md).
+You must have CoughDetector, the collar, the USB-C cable, and the power adapter. You must also have a Windows or Linux computer with [DeviceTool](../devicetool/quick-start.md).
 
-Open only the USB-C cover. Only the maintainer takes out the SD card.
+Open only the USB-C cover. Only the maintainer removes the SD card.
 
-> **Warning:** CoughDetector runs on lithium-ion cells. If it gets hot, smells, hisses, swells or smokes, follow the emergency card. [Battery safety](manual/care-and-maintenance.md#battery-safety) has the rules for handling it.
+> **Warning:** Obey the instructions on the emergency card immediately if CoughDetector becomes hot, expands, or releases smoke. Also obey them if you hear a hiss or smell something unusual. The lithium-ion cells can cause a fire and poisonous smoke. Before you use CoughDetector, read [Battery safety](manual/care-and-maintenance.md#battery-safety).
 
-## 1. Charge the device
+## 1. Charge CoughDetector
 
-1. At the charging point, open the USB-C cover and connect the device to the power adapter from the kit.
-2. Stay with it until all five battery lights are green.
-3. Unplug the cable, close the USB-C cover, and write the charge on the charging sheet.
+1. At the charging point, open the USB-C cover.
+2. Connect CoughDetector to the power adapter from the kit.
+3. Stay with CoughDetector until all five battery lights are green.
+4. Disconnect the cable.
+5. Close the USB-C cover.
+6. Record the charge on the charging sheet.
 
-**Result:** The device is fully charged.
+**Result:** CoughDetector is fully charged.
 
 ## 2. Set the clock
 
-Set the device clock with DeviceTool's clock program, as described in [Set the clock](../devicetool/manual/set-the-clock.md). Then unplug the cable and close the USB-C cover.
+1. Set the device clock with the clock program of DeviceTool. Refer to [Set the clock](../devicetool/manual/set-the-clock.md).
+2. Disconnect the cable.
+3. Close the USB-C cover.
 
-**Result:** The program shows **PASS**, and the device clock is set to UTC.
+**Result:** The program shows **PASS**. The device clock is set to UTC.
 
-## 3. Fit the collar
+## 3. Put CoughDetector on the horse
 
-1. Check that the device is undamaged and doesn't smell.
+1. Make sure that CoughDetector has no damage and that you do not smell something unusual.
 2. Attach CoughDetector to the collar.
-3. Put the collar around the horse's neck, with the device over the trachea.
-4. Check that the microphone opening on top is not covered.
-5. Tighten the collar so the device can't move, without pressing.
+3. Put the collar around the neck of the horse, with CoughDetector on the trachea.
+4. Make sure that the microphone opening on the top is not blocked.
+5. Tighten the collar until CoughDetector cannot move. The collar must not push against the neck.
 
-**Result:** The device sits firmly over the trachea and doesn't rub.
+**Result:** CoughDetector stays in position on the trachea and does not rub.
 
 ## 4. Start a recording
 
-1. Hold the main button for 5–6 seconds to turn the device on.
-2. Press the main button once, release it, then press again within 5 seconds.
+1. To start CoughDetector, push and hold the main button for 5–6 seconds.
+2. Push the main button one time and release it.
+3. In less than 5 seconds, push the main button again.
 
-**Result:** The status light turns yellow, then pink. The device is recording. After 5 seconds the lights turn off; the recording continues.
+**Result:** The status light becomes yellow, and then pink. The recording is in progress. After 5 seconds, the lights go off, but the recording continues.
 
-> **Note:** To check later that it still records, press the main button once. A pink status light means it is recording. One press only shows the status.
+> **Note:** During a recording, you can push the main button one time to see the status. A pink status light shows that the recording is in progress. The recording does not stop.
+
+> **Caution:** Do not connect a USB cable during a recording. When you disconnect the cable, the recording stops.
 
 ## 5. Stop the recording
 
-1. Press the main button once, release it, then press again within 5 seconds.
+1. Push the main button one time and release it.
+2. In less than 5 seconds, push the main button again.
 
-**Result:** The status light turns yellow, then green. The recording is closed.
+**Result:** The status light becomes yellow, and then green. The recording is completed.
 
 ## 6. Copy the data
 
-1. Open the USB-C cover, connect the device to your computer, and wait until the status light is blue.
-2. Check the clock without setting it, as described in [Set the clock](../devicetool/manual/set-the-clock.md#check-the-clock-without-setting-it). Write down the **Clock difference**.
-3. Copy the whole recording folder, for example `C_001_20261218_213045_20261028_00`, to your computer, as described in [Copy the recordings](manual/after-a-recording.md#copy-the-recordings).
-4. Eject the device, unplug the cable and close the USB-C cover.
+1. Open the USB-C cover and connect CoughDetector to your computer.
+2. Wait until the status light is blue.
+3. Do a check of the clock, but do not set it. Refer to [Check the clock](../devicetool/manual/set-the-clock.md#check-the-clock-without-setting-it).
+4. Record the **Clock difference**.
+5. Copy the full recording folder, for example `C_001_20261218_213045_20261028_00`, to your computer. Refer to [Copy the recordings](manual/after-a-recording.md#copy-the-recordings).
+6. Eject CoughDetector on your computer.
+7. Disconnect the cable and close the USB-C cover.
 
-**Result:** The recording is on your computer. To delete it from the card, see [Delete the recordings from the card](manual/after-a-recording.md#delete-the-recordings-from-the-card).
+**Result:** The recording is on your computer. To delete it from the card, refer to [Delete the recordings from the card](manual/after-a-recording.md#delete-the-recordings-from-the-card).
 
-## What the lights mean
+## The lights
 
-| Status light | Meaning |
+| Status light | Condition |
 |---|---|
-| Green | Ready, on battery |
-| Blue | Ready, USB cable connected |
-| Yellow | Busy. Wait. |
-| Pink | Recording |
-| Short red flash after turning on | The clock is not set |
-| Red, staying on | A fault. Contact the maintainer. |
-| Off | The lights are asleep. Press once. |
+| Green | On, with battery power. You can start a recording. |
+| Blue | On, with a USB cable connected |
+| Yellow | A task is in progress. Wait. |
+| Pink | A recording is in progress. |
+| Red flash after you start CoughDetector | The clock is not set. |
+| Red, stays on | Malfunction. Contact the maintainer. |
+| Off | The lights went off after 5 seconds. Push the main button one time. |
 
-The battery lights count up from the main button: each is about 20% of a full charge. [Overview](manual/overview.md#the-main-button) has the full list.
+The first battery light is the light nearest to the main button. Each light shows approximately 20% of a full charge. For the full list, refer to [Overview](manual/overview.md#the-main-button).
 
-## Common problems
+## Problems and solutions
 
-| What you see | What to do |
+| Problem | Solution |
 |---|---|
-| Nothing happens when you press the main button. | Hold it for 5–6 seconds. If nothing happens, charge the device. |
-| A recording doesn't start. | The battery is below 15%, or the card is full. Charge the device, or delete old recordings from the card. |
-| The status light is red while you hold the main button. | A USB cable is connected. Unplug it. |
-| The computer doesn't show the device. | Stop the recording. Try another cable. |
-| The device doesn't respond. | Hold the main button for about 20 seconds, until it restarts. |
+| You push the main button, but the lights stay off. | Push and hold the main button for 5–6 seconds. If the lights stay off, charge CoughDetector. |
+| A recording does not start. | The battery charge is less than 15%, or the card is full. Charge CoughDetector, or delete previous recordings from the card. |
+| The status light is red while you hold the main button. | A USB cable is connected. Disconnect it. |
+| The computer does not show CoughDetector. | Stop the recording. Try a different cable. |
+| CoughDetector does not operate. | Push and hold the main button for approximately 20 seconds, until CoughDetector starts again. |
 
-> **Caution:** Don't connect a USB cable during a recording. When you unplug it, the recording stops.
+For more problems and solutions, refer to [Troubleshooting](manual/troubleshooting.md).
 
-More problems and solutions: [Troubleshooting](manual/troubleshooting.md).
+## Version and support
 
-## Version and help
+This guide is applicable to DeviceTool 0.4.0 and the CoughDetector firmware in it (December 2026).
 
-This guide matches DeviceTool 0.4.0 and the CoughDetector firmware in it (December 2026).
-
-For help, contact the maintainer: [janusnaefus on GitHub](https://github.com/janusnaefus). Send the device ID, what happened, and the log files listed in [Get help](manual/troubleshooting.md#get-help).
+For support, contact the maintainer: [janusnaefus on GitHub](https://github.com/janusnaefus). Send the device ID, a description of the problem, and the log files. For the list of log files, refer to [Contact the maintainer](manual/troubleshooting.md#contact-the-maintainer).

@@ -1,76 +1,124 @@
-# Care and maintenance
+# Safety and maintenance
 
-CoughDetector is made for use on a horse, in a stable or outside. Study staff charge and clean it. The maintainer looks after the firmware and the SD cards.
+You can use CoughDetector on a horse, in a stable or outdoors. Study staff charge and clean CoughDetector. The maintainer does the maintenance of the firmware and the SD cards.
 
 ## Battery safety
 
 <!-- Source: the lab's Battery Safety Policy v0.2, Appendix B (Handling). Keep in line with it, and with the DustMonitor manual. -->
 
-CoughDetector runs on two lithium-ion cells. A damaged or wrongly charged cell can overheat, give off toxic smoke and catch fire. In a stable, straw and hay are close by. The rules in this section are binding for everyone who handles CoughDetector.
+CoughDetector has two lithium-ion cells. A damaged or incorrectly charged cell can become too hot, release poisonous smoke, and cause a fire. In a stable, there is straw and hay near CoughDetector. All persons who use CoughDetector must obey the rules in this section.
 
-At handover, the maintainer walks you through these rules and shows you the charging point. You also get the handler kit: a metal bucket with sand, heat-resistant gloves, a belt cutter, a padded transport case and the emergency card.
+When you receive CoughDetector, the maintainer tells you about these rules and shows you the charging point. You also receive the handler kit. The kit contains:
 
-> **Warning:** If CoughDetector gets hot, smells, hisses, swells or smokes, follow the emergency card.
+- A metal bucket with sand
+- Heat-resistant gloves
+- A belt cutter
+- A padded transport case
+- The emergency card.
 
-### Check CoughDetector before and after wear
+> **Warning:** Obey the instructions on the emergency card immediately if one of these conditions occurs. The cells can cause a fire and poisonous smoke.
+>
+> - CoughDetector becomes hot.
+> - You smell something unusual.
+> - You hear a hiss.
+> - CoughDetector expands.
+> - CoughDetector releases smoke.
 
-Before you fit CoughDetector, check that:
+### Examine CoughDetector before and after a recording
 
-- the case has no cracks, dents or bulges, and the covers are closed;
-- it doesn't smell;
-- it is cold before you turn it on;
-- you can release the collar quickly.
+Before you put CoughDetector on the horse, make sure that:
 
-Take CoughDetector off before MRI or CT, anaesthesia, the recovery box or horse transport.
+- The case has no cracks, dents, or bulges
+- The covers are closed
+- You do not smell something unusual
+- CoughDetector is cold before you start it
+- You can release the collar quickly.
 
-When you take it off, count the devices: every device that went on must come off. Then check whether it is warm, damaged, stamped on or crushed.
+Remove CoughDetector from the horse before:
 
-Write every drop, stamping and finding in the device logbook, even if CoughDetector seems fine.
+- An MRI scan or a CT scan
+- Anesthesia
+- The recovery box
+- Transport of the horse.
 
-### Put a suspect device aside
+After you remove the devices from the horse, count them. The number of devices that you removed must agree with the number of devices that you installed. Then, examine CoughDetector:
 
-CoughDetector is a suspect device if it:
+- Make sure that it is not warm.
+- Make sure that it is not damaged or crushed.
+- Find if a horse put its weight on it.
 
-- won't turn on, won't charge, or runs clearly shorter than usual;
-- is warm when it should be cold;
-- is cracked, swollen or smells;
-- was stamped on, crushed or chewed.
+Record these items in the device logbook, also when CoughDetector has no damage:
 
-Put a suspect device in the metal bucket, close the lid and leave it there, away from anything that burns. Don't charge it. Write it in the device logbook, and tell the maintainer, who checks it.
+- Each time that CoughDetector falls
+- Each time that a horse puts its weight on CoughDetector
+- Each defect that you find.
+
+### Isolate a suspect device
+
+CoughDetector is a suspect device if one of these conditions occurs:
+
+- CoughDetector does not start.
+- CoughDetector does not charge.
+- The operation time is much shorter than usual.
+- CoughDetector is warm when it must be cold.
+- CoughDetector has a crack, or it expanded.
+- You smell something unusual.
+- A horse put its weight on CoughDetector.
+- CoughDetector is crushed, or has marks from teeth.
+
+> **Warning:** Do not charge a suspect device. A damaged cell can cause a fire and poisonous smoke.
+
+1. Put the suspect device in the metal bucket.
+2. Close the lid.
+3. Keep the bucket away from flammable materials. Do not remove the device from the bucket.
+4. Record the suspect device in the device logbook.
+5. Tell the maintainer. The maintainer will examine the device.
 
 ### Charge safely
 
-- Charge CoughDetector only off the horse, at the charging point in a lab or office. Never in a stable, and never at home.
-- Use only the power adapter from the kit. A computer is only for setting the clock and copying data.
-- Stay while it charges, during working hours. Charge overnight only inside the fire-resistant charging cabinet.
-- Charge at 10–30 °C, never below 0 °C. Let a cold device warm to room temperature first.
-- Write every charge on the charging sheet: date, device, start, end and your initials.
-- Never charge a damaged or suspect device.
+> **Warning:** Obey these rules when you charge CoughDetector. An incorrectly charged cell can cause a fire and poisonous smoke.
+>
+> - Do not charge CoughDetector while it is on the horse.
+> - Charge CoughDetector only at the charging point in a lab or an office. Do not charge it in a stable or at home.
+> - Use only the power adapter from the kit. Use a computer only to set the clock and to copy data.
+> - Charge CoughDetector during working hours, and stay with it while it charges.
+> - At night, charge CoughDetector only in the fire-resistant charging cabinet.
+> - Charge CoughDetector at 10–30 °C. Do not charge it at less than 0 °C.
+> - If CoughDetector is cold, let it become warm before you charge it. It must be at room temperature.
+> - Do not charge a damaged device or a suspect device.
 
-### Store and carry CoughDetector
+Record each charge on the charging sheet. Write the date, the device, the start time, the end time, and your initials.
 
-Store CoughDetector at 30–50% charge, in the charging cabinet or a fire-safe container. Look at stored devices once a month, and stay with the first charge after storage.
+### Storage and transport
 
-Carry CoughDetector switched off, in the padded case. You can take it by car, by bicycle or now and then by public transport. Never take a damaged or suspect device on public transport, never ship a device, and never leave one in a parked car.
+Keep CoughDetector in the charging cabinet or in a fire-safe container. The battery charge must be 30–50%. Examine the devices in storage one time each month. After storage, stay with CoughDetector during the first charge.
 
-### Give old devices back
+Before transport, stop CoughDetector and put it in the padded case. You can use a car or a bicycle. You can also use public transport, but not frequently.
 
-Never throw CoughDetector or its cells away. Give devices you no longer need, and damaged ones, back to the maintainer, who disposes of the cells.
+> **Warning:** Obey these rules for transport. A damaged cell or a hot cell can cause a fire and poisonous smoke.
+>
+> - Do not move a damaged device or a suspect device on public transport.
+> - Do not send CoughDetector with a shipping service.
+> - Do not keep CoughDetector in a parked car.
+
+### Give unwanted devices to the maintainer
+
+Do not put CoughDetector or its cells in the trash. Give unwanted devices and damaged devices to the maintainer. The maintainer will discard the cells safely.
 
 ## Water
 
-CoughDetector is water-resistant. Rain and a wet horse do no harm.
+CoughDetector is water-resistant. Rain or a wet horse does not cause damage.
 
-> **Caution:** Never soak CoughDetector or put it under water. Keep the USB-C cover closed.
+> **Caution:** Do not soak CoughDetector or put it into water. Keep the USB-C cover closed. Water in CoughDetector can cause damage.
 
 ## Cleaning
 
-Wipe CoughDetector with a damp cloth or a disinfectant wipe. Keep the microphone opening on the top free and clean.
+Clean CoughDetector with a moist cloth or a disinfectant wipe. Make sure that the microphone opening on the top is clean and is not blocked.
 
 ## Firmware updates
 
-The maintainer tells you when CoughDetector needs new firmware. Each firmware package is made for one device, so check that the device ID in the package matches the device. [Update the firmware](../../devicetool/manual/update-firmware.md) explains how to install it.
+The maintainer tells you when new firmware is necessary for CoughDetector. Each firmware package is for only one device. Thus, make sure that the device ID in the package is the same as the ID of the device. To install the firmware, refer to [Update the firmware](../../devicetool/manual/update-firmware.md).
 
 ## SD cards
 
-CoughDetector comes with an SD card inside, and only the maintainer takes it out. CoughDetector works only with the SD card it came with. Don't swap cards between devices.
+CoughDetector is supplied with an SD card. Only the maintainer removes the card. CoughDetector operates only with this SD card. Do not interchange the cards of different devices.
