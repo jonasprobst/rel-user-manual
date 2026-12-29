@@ -49,7 +49,7 @@ Put a suspect device in the metal bucket, close the lid and leave it there, away
 
 ### Store and carry DustMonitor
 
-Between studies, store DustMonitor at 30–50% charge, in the charging cabinet or a fire-safe container. Look at stored devices once a month, and stay with the first charge after storage.
+Store DustMonitor at 30–50% charge, in the charging cabinet or a fire-safe container. Look at stored devices once a month, and stay with the first charge after storage.
 
 Carry DustMonitor switched off, in the padded case. You can take it by car, by bicycle or now and then by public transport. Never take a damaged or suspect device on public transport, never ship a device, and never leave one in a parked car.
 

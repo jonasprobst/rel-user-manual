@@ -2,7 +2,7 @@
 
 A typical recording runs for 72 hours. DustMonitor records until you stop it, or until the battery runs low or the SD card is full.
 
-Before you put on the halter, charge DustMonitor and set its clock, as described in [Before a study](before-a-study.md).
+Before you put on the halter, charge DustMonitor and set its clock, as described in [Before a recording](before-a-recording.md).
 
 ## Put the halter on the horse
 
@@ -45,7 +45,7 @@ Stop the recording the same way you started it: press the main button once, then
 
 The status light turns yellow while DustMonitor closes the recording, then green. The recording is now complete.
 
-When you take the halter off the horse, check DustMonitor, as described in [Check DustMonitor before and after wear](care-and-maintenance.md#check-dustmonitor-before-and-after-wear). [After a study](after-a-study.md) explains how to copy the recording to your computer.
+When you take the halter off the horse, check DustMonitor, as described in [Check DustMonitor before and after wear](care-and-maintenance.md#check-dustmonitor-before-and-after-wear). [After a recording](after-a-recording.md) explains how to copy the recording to your computer.
 
 ## When a recording stops by itself
 

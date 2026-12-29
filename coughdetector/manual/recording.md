@@ -2,7 +2,7 @@
 
 A typical recording runs for 72 hours. CoughDetector records until you stop it, or until the battery runs low or the SD card is full.
 
-Before you fit CoughDetector, charge it and set its clock, as described in [Before a study](before-a-study.md).
+Before you fit CoughDetector, charge it and set its clock, as described in [Before a recording](before-a-recording.md).
 
 ## Fit the device on the horse
 
@@ -44,7 +44,7 @@ Stop the recording the same way you started it: press the main button once, then
 
 The status light turns yellow while CoughDetector closes the recording, then green. The recording is now complete.
 
-When you take CoughDetector off the horse, check it, as described in [Check CoughDetector before and after wear](care-and-maintenance.md#check-coughdetector-before-and-after-wear). [After a study](after-a-study.md) explains how to copy the recording to your computer.
+When you take CoughDetector off the horse, check it, as described in [Check CoughDetector before and after wear](care-and-maintenance.md#check-coughdetector-before-and-after-wear). [After a recording](after-a-recording.md) explains how to copy the recording to your computer.
 
 ## When a recording stops by itself
 

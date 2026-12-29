@@ -60,7 +60,8 @@ Use the words the reader sees and says: the label on the device or screen, other
 | SD card, or card ("microSD" only in specifications) | SD-card, sd card, memory card |
 | device clock | UTC clock, RTC |
 | device ID (for example `C_001`) | unit ID, serial, device name |
-| recording, recording folder | session, session folder |
+| recording (one start to stop, usually about 72 hours on a horse), recording folder | session, session folder, study (for one recording) |
+| study (only the research project), study staff | |
 | maintainer | developer, support team |
 
 Until the firmware and DeviceTool messages change, write "update button (BOOT on screen)" the first time in a chapter.

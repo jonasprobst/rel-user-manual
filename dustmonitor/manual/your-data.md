@@ -94,7 +94,7 @@ The device clock names the recording folders and stamps every log entry. It runs
 
 To get Swiss time, add 1 hour in winter and 2 hours in summer. For example, `2026-11-26T11:56:48.614Z` is 12:56:48 in Bern.
 
-The device clock can drift by a few seconds a day, more when it is much warmer or colder than room temperature. This figure comes from the clock crystal's specification and has not been measured on DustMonitor. That is why you set the clock before every study, and check it after.
+The device clock can drift by a few seconds a day, more when it is much warmer or colder than room temperature. This figure comes from the clock crystal's specification and has not been measured on DustMonitor. That is why you set the clock before every recording, and check it after.
 
 If the clock is not set, DustMonitor still records, but its dates and times are wrong. Folder names then show `NO_RTC`, and logs show `utc=invalid_rtc` instead of a time.
 

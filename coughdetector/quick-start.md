@@ -47,7 +47,7 @@ Set the device clock with DeviceTool's clock program, as described in [Set the c
 
 ## 5. Stop the recording
 
-After the study, usually 72 hours:
+Usually after 72 hours:
 
 1. Press the main button once, release it, then press again within 5 seconds.
 
@@ -57,10 +57,10 @@ After the study, usually 72 hours:
 
 1. Connect the device to your computer and wait until the status light is blue.
 2. Check the clock without setting it, as described in [Set the clock](../devicetool/manual/set-the-clock.md#check-the-clock-without-setting-it). Write down the **Clock difference**.
-3. Copy the whole recording folder, for example `C_001_20261218_213045_20261028_00`, to your computer, as described in [Copy the recordings](manual/after-a-study.md#copy-the-recordings).
+3. Copy the whole recording folder, for example `C_001_20261218_213045_20261028_00`, to your computer, as described in [Copy the recordings](manual/after-a-recording.md#copy-the-recordings).
 4. Eject the device, unplug the cable and close the USB-C cover.
 
-**Result:** The recording is on your computer. To free the SD card, see [After a study](manual/after-a-study.md).
+**Result:** The recording is on your computer. To free the SD card, see [After a recording](manual/after-a-recording.md).
 
 ## What the lights mean
 

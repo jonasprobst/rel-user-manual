@@ -1,6 +1,6 @@
-# Before a study
+# Before a recording
 
-Prepare DustMonitor the day before a study, so it is ready when you put on the halter:
+Prepare DustMonitor the day before a recording, so it is ready when you put on the halter:
 
 1. Charge it.
 2. [Set its clock](../../devicetool/manual/set-the-clock.md).
@@ -36,7 +36,7 @@ DustMonitor doesn't let you delete files over USB yet, so old recordings stay on
 
 1. Connect DustMonitor to your computer with the USB-C cable.
 2. Open DustMonitor in your computer's file browser.
-3. If old recording folders are still on the card, check that they are on your computer. Copy them if not, as described in [After a study](after-a-study.md).
+3. If old recording folders are still on the card, check that they are on your computer. Copy them if not, as described in [After a recording](after-a-recording.md).
 
 **Result:** All recordings on the card are also on your computer.
 

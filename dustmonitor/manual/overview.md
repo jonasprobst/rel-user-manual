@@ -51,7 +51,7 @@ With a USB cable connected, the lights stay on, but the main button doesn't work
 | Blue | Ready, with a USB cable connected. |
 | Yellow | Busy: starting, preparing or closing a recording, or opening the files to a computer. Wait until it changes. |
 | Pink | Recording. |
-| Short red flash after you turn it on | The device clock is not set. DustMonitor still records, but with wrong dates and times. [Set the clock](../../devicetool/manual/set-the-clock.md) before the study. |
+| Short red flash after you turn it on | The device clock is not set. DustMonitor still records, but with wrong dates and times. [Set the clock](../../devicetool/manual/set-the-clock.md) before you start a recording. |
 | Red while you hold the main button | A USB cable is connected, so the main button does nothing. |
 | Red, staying on | A fault. Keep the recording folder and the `D_001_EVENTS.LOG` file, and [get help](troubleshooting.md#get-help). |
 | Off | The lights are asleep. Press the main button once. |
@@ -62,7 +62,7 @@ Press the main button once to see the battery level. The five battery lights cou
 
 All five yellow means DustMonitor doesn't know its charge level. Charge it fully to fix this.
 
-While DustMonitor charges, the battery lights show the progress instead. [Charge DustMonitor](before-a-study.md#charge-dustmonitor) explains what you see.
+While DustMonitor charges, the battery lights show the progress instead. [Charge DustMonitor](before-a-recording.md#charge-dustmonitor) explains what you see.
 
 ## The update button
 
