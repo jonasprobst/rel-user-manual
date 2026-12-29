@@ -73,6 +73,6 @@ The maintainer tells you when DustMonitor needs new firmware. Each firmware pack
 
 ## SD cards
 
-DustMonitor comes with an SD card inside, and only the maintainer opens the SD card cover. DustMonitor doesn't let you delete files over USB yet, so contact the maintainer to clear the card when it is getting full.
+DustMonitor comes with an SD card inside, and only the maintainer takes it out. DustMonitor doesn't let you delete files over USB yet, so contact the maintainer to clear the card when it is getting full.
 
 DustMonitor works only with the SD card it came with. Don't swap cards between devices.

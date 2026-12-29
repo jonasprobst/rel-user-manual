@@ -19,13 +19,13 @@ CoughDetector sits on its collar around the horse's neck, over the trachea. The 
 
 ## Start a recording
 
-If CoughDetector is off, hold the button for 5–6 seconds, then release it. It is off after charging. The status light turns green.
+If CoughDetector is off, hold the main button for 5–6 seconds, then release it. It is off after charging. The status light turns green.
 
 If the status light flashes red briefly first, the device clock is not set. CoughDetector would still record, but with wrong dates and times. [Set the clock](../../devicetool/manual/set-the-clock.md) before you go on.
 
 To start the recording:
 
-1. Press the button once. The lights turn on.
+1. Press the main button once. The lights turn on.
 2. Press it again within 5 seconds.
 
 **Result:** The status light turns yellow while CoughDetector prepares the recording, then pink. Pink means it is recording.
@@ -34,13 +34,13 @@ After 5 seconds, the lights go out to save battery. The recording carries on.
 
 ## During the recording
 
-To see whether CoughDetector is still recording, press the button once. A pink status light means it is. A single press only shows the status, and never stops a recording.
+To see whether CoughDetector is still recording, press the main button once. A pink status light means it is. A single press only shows the status, and never stops a recording.
 
 > **Caution:** Don't connect a USB cable during a recording. CoughDetector doesn't charge while it records. When you unplug the cable, the recording stops and CoughDetector turns off.
 
 ## Stop a recording
 
-Stop the recording the same way you started it: press the button once, then again within 5 seconds. If the lights are still on from an earlier press, one press is enough.
+Stop the recording the same way you started it: press the main button once, then again within 5 seconds. If the lights are still on from an earlier press, one press is enough.
 
 The status light turns yellow while CoughDetector closes the recording, then green. The recording is now complete.
 

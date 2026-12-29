@@ -2,11 +2,13 @@
 
 This guide takes you through one recording, from charging to copying the data. The [User Manual](README.md) has the details.
 
-> **Note:** A labelled picture will be added when the case design is final. Until then, see the parts table in [Overview](manual/overview.md).
+![The parts of CoughDetector, seen from the top and from the front](images/CoughDetector-UI.png){width=100%}
+
+[The device](manual/overview.md#the-device) says what each part is for.
 
 You need: CoughDetector, the collar, the USB-C cable, the power adapter, and a Windows or Linux computer with [DeviceTool](../devicetool/quick-start.md).
 
-Open only the USB-C cover. Only the maintainer opens the SD card cover.
+Open only the USB-C cover. Only the maintainer takes out the SD card.
 
 > **Warning:** CoughDetector runs on lithium-ion cells. If it gets hot, smells, hisses, swells or smokes, follow the emergency card. [Battery safety](manual/care-and-maintenance.md#battery-safety) has the rules for handling it.
 
@@ -36,18 +38,18 @@ Set the device clock with DeviceTool's clock program, as described in [Set the c
 
 ## 4. Start a recording
 
-1. Hold the button for 5–6 seconds to turn the device on.
-2. Press the button once, release it, then press again within 5 seconds.
+1. Hold the main button for 5–6 seconds to turn the device on.
+2. Press the main button once, release it, then press again within 5 seconds.
 
 **Result:** The status light turns yellow, then pink. The device is recording. After 5 seconds the lights turn off; the recording continues.
 
-> **Note:** To check later that it still records, press the button once. A pink status light means it is recording. One press only shows the status.
+> **Note:** To check later that it still records, press the main button once. A pink status light means it is recording. One press only shows the status.
 
 ## 5. Stop the recording
 
 After the study, usually 72 hours:
 
-1. Press the button once, release it, then press again within 5 seconds.
+1. Press the main button once, release it, then press again within 5 seconds.
 
 **Result:** The status light turns yellow, then green. The recording is closed.
 
@@ -72,17 +74,17 @@ After the study, usually 72 hours:
 | Red, staying on | A fault. Contact the maintainer. |
 | Off | The lights are asleep. Press once. |
 
-The battery lights count up from the button: each is about 20% of a full charge. [Overview](manual/overview.md#the-button) has the full list.
+The battery lights count up from the main button: each is about 20% of a full charge. [Overview](manual/overview.md#the-main-button) has the full list.
 
 ## Common problems
 
 | What you see | What to do |
 |---|---|
-| Nothing happens when you press the button. | Hold it for 5–6 seconds. If nothing happens, charge the device. |
+| Nothing happens when you press the main button. | Hold it for 5–6 seconds. If nothing happens, charge the device. |
 | A recording doesn't start. | The battery is below 15%, or the card is full. Charge the device, or free the card. |
-| The status light is red while you hold the button. | A USB cable is connected. Unplug it. |
+| The status light is red while you hold the main button. | A USB cable is connected. Unplug it. |
 | The computer doesn't show the device. | Stop the recording. Try another cable. |
-| The device doesn't respond. | Hold the button for about 20 seconds, until it restarts. |
+| The device doesn't respond. | Hold the main button for about 20 seconds, until it restarts. |
 
 > **Caution:** Don't connect a USB cable during a recording. When you unplug it, the recording stops.
 

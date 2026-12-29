@@ -4,7 +4,7 @@ Each recording goes into its own folder on the SD card. This chapter explains th
 
 ## The device ID
 
-Every CoughDetector has a device ID, for example `C_001`. It is shown in the window on the front, and every file and folder name on the card starts with it.
+Every CoughDetector has a device ID, for example `C_001`. It is shown on the front, and every file and folder name on the card starts with it.
 
 The device ID stays the same when you set the clock or change the card. A CoughDetector without an ID uses `C_` followed by a long factory number. Contact the maintainer if you see one.
 

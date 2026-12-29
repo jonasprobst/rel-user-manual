@@ -10,8 +10,8 @@ swap:
   'Connect[- ][Tt]ool': DeviceTool
   '[Dd]evice [Tt]ool': DeviceTool
   '[Cc]lock tool': DeviceTool
-  'ON button': button
-  '[Mm]ain button': button
+  'ON button': main button
+  '[Cc]ontrol button': main button
   'BOOT (?:button|hole)': update button
   '[Rr]eset hole': update button
   '[Ss]tatus LED': status light

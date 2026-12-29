@@ -1,7 +1,7 @@
 # Glossary
 
 **Battery lights**
-: The five lights next to the button that show the battery level. See [The battery lights](overview.md#the-battery-lights).
+: The five lights next to the main button that show the battery level. See [The battery lights](overview.md#the-battery-lights).
 
 **BOOT**
 : The name DeviceTool and DustMonitor's own texts use for the update button.
@@ -23,6 +23,9 @@
 
 **Firmware**
 : The software inside DustMonitor.
+
+**Main button**
+: The button on top of DustMonitor, between the status light and the battery lights. It turns DustMonitor on and off, and starts and stops recordings. See [The main button](overview.md#the-main-button).
 
 **Maintainer**
 : The person who looks after the devices. Contact them for help and firmware updates.
@@ -49,7 +52,7 @@
 : A device that shows signs of possible battery damage. See [Put a suspect device aside](care-and-maintenance.md#put-a-suspect-device-aside).
 
 **Status light**
-: The light next to the button that shows what DustMonitor is doing. See [The status light](overview.md#the-status-light).
+: The light next to the main button that shows what DustMonitor is doing. See [The status light](overview.md#the-status-light).
 
 **UID**
 : A long factory number that identifies the device's processor. It appears in the logs. You only need it for support.

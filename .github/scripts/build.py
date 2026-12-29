@@ -26,6 +26,11 @@ FOLDERS = ["coughdetector", "dustmonitor", "devicetool"]
 SITE_DIRS = FOLDERS  # plus the top-level README.md
 SITE_URL = os.environ.get("SITE_URL", "https://jonasprobst.github.io/rel-user-manual/")
 REPO_URL = os.environ.get("REPO_URL", "https://github.com/jonasprobst/rel-user-manual/")
+# The picture on a User Manual's title page, from <folder>/images/.
+COVER_IMAGES = {
+    "coughdetector": "CoughDetector-3D.png",
+    "dustmonitor": "DustMonitor-3D-back.png",
+}
 LINK = re.compile(r'(!?)\[([^\]]*)\]\(([^)\s]+)((?:\s+"[^"]*")?)\)')
 SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:", re.I)
 
@@ -149,6 +154,22 @@ def pandoc(args, cwd=ROOT):
         print("  pandoc:", line)
 
 
+def cover_header(folder, tmp):
+    """Write a LaTeX header that adds the folder's COVER_IMAGES picture under the title."""
+    if folder not in COVER_IMAGES:
+        return None
+    picture = os.path.join(ROOT, folder, "images", COVER_IMAGES[folder])
+    if not os.path.isfile(picture):
+        sys.exit(f"title page picture {os.path.relpath(picture, ROOT)} does not exist")
+    header = os.path.join(tmp, folder + "-cover.tex")
+    with open(header, "w", encoding="utf-8") as f:
+        # \maketitle prints \@title; add the picture to it once the title is set.
+        f.write("\\usepackage{graphicx}\n\\makeatletter\n\\AtBeginDocument{\\g@addto@macro\\@title{"
+                f"\\par\\vspace{{3em}}\\includegraphics[width=0.8\\textwidth]{{{picture}}}}}}}\n"
+                "\\makeatother\n")
+    return header
+
+
 def build_pdfs(out, version):
     os.makedirs(out, exist_ok=True)
     font = os.environ.get("PDF_MAINFONT")
@@ -170,6 +191,9 @@ def build_pdfs(out, version):
             if numbered:
                 args += ["--toc", "--number-sections", "--top-level-division=chapter",
                          "-V", "documentclass=report", "--shift-heading-level-by=0"]
+                cover = cover_header(name.removesuffix("-manual"), tmp)
+                if cover:
+                    args += ["--include-in-header", cover]
             print("pdf ", name)
             pandoc(args)
 
