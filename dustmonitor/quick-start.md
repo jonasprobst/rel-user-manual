@@ -48,15 +48,13 @@ The device beeps once an hour during a recording.
 
 ## 5. Stop the recording
 
-Usually after 72 hours:
-
 1. Press the main button once, release it, then press again within 5 seconds.
 
 **Result:** The status light turns yellow, then green. The recording is closed.
 
 ## 6. Copy the data
 
-1. Connect the device to your computer and wait until the status light is blue.
+1. Open the USB-C cover, connect the device to your computer, and wait until the status light is blue.
 2. Check the clock without setting it, as described in [Set the clock](../devicetool/manual/set-the-clock.md#check-the-clock-without-setting-it). Write down the **Clock difference**.
 3. Copy the whole recording folder, for example `D_001_20261218_213045_20261207_00`, to your computer, as described in [Copy the recordings](manual/after-a-recording.md#copy-the-recordings).
 4. Eject the device, unplug the cable and close the USB-C cover.

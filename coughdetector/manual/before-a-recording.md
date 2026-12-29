@@ -34,9 +34,10 @@ CoughDetector also stops charging when its batteries are too warm or too cold, t
 
 A 72-hour recording needs about 27 GB. An SD card with no old recordings on it has room for two of them.
 
-1. Connect CoughDetector to your computer with the USB-C cable.
-2. Open CoughDetector in your computer's file browser.
-3. If old recording folders are still on the card, copy and delete them, as described in [After a recording](after-a-recording.md).
+1. Open the USB-C cover, and connect CoughDetector to your computer.
+2. Wait until the status light is blue.
+3. Open CoughDetector in your computer's file browser.
+4. If old recording folders are still on the card, copy and delete them, as described in [After a recording](after-a-recording.md).
 
 **Result:** Only the files in the top folder of the card are left, and the card has room for the recording.
 
@@ -44,7 +45,7 @@ A 72-hour recording needs about 27 GB. An SD card with no old recordings on it h
 
 A one-minute recording shows that CoughDetector works before you take it to the horse.
 
-1. Unplug the USB cable. CoughDetector turns off.
+1. Eject CoughDetector in your computer's file browser, unplug the cable and close the USB-C cover. CoughDetector turns off.
 2. Hold the main button for 5–6 seconds to turn it on.
 3. Press the main button once, then again within 5 seconds, to start a recording.
 4. Wait until the status light is pink, then wait one minute.

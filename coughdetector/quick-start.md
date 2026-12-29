@@ -47,20 +47,18 @@ Set the device clock with DeviceTool's clock program, as described in [Set the c
 
 ## 5. Stop the recording
 
-Usually after 72 hours:
-
 1. Press the main button once, release it, then press again within 5 seconds.
 
 **Result:** The status light turns yellow, then green. The recording is closed.
 
 ## 6. Copy the data
 
-1. Connect the device to your computer and wait until the status light is blue.
+1. Open the USB-C cover, connect the device to your computer, and wait until the status light is blue.
 2. Check the clock without setting it, as described in [Set the clock](../devicetool/manual/set-the-clock.md#check-the-clock-without-setting-it). Write down the **Clock difference**.
 3. Copy the whole recording folder, for example `C_001_20261218_213045_20261028_00`, to your computer, as described in [Copy the recordings](manual/after-a-recording.md#copy-the-recordings).
 4. Eject the device, unplug the cable and close the USB-C cover.
 
-**Result:** The recording is on your computer. To free the SD card, see [After a recording](manual/after-a-recording.md).
+**Result:** The recording is on your computer. To delete it from the card, see [Delete the recordings from the card](manual/after-a-recording.md#delete-the-recordings-from-the-card).
 
 ## What the lights mean
 
@@ -81,7 +79,7 @@ The battery lights count up from the main button: each is about 20% of a full ch
 | What you see | What to do |
 |---|---|
 | Nothing happens when you press the main button. | Hold it for 5–6 seconds. If nothing happens, charge the device. |
-| A recording doesn't start. | The battery is below 15%, or the card is full. Charge the device, or free the card. |
+| A recording doesn't start. | The battery is below 15%, or the card is full. Charge the device, or delete old recordings from the card. |
 | The status light is red while you hold the main button. | A USB cable is connected. Unplug it. |
 | The computer doesn't show the device. | Stop the recording. Try another cable. |
 | The device doesn't respond. | Hold the main button for about 20 seconds, until it restarts. |

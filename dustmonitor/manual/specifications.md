@@ -13,7 +13,7 @@
 | | |
 |---|---|
 | Battery | Two Molicel INR18650-M35A lithium-ion cells in parallel, each with its own fuse and temperature sensor. 3500 mAh per cell; 7000 mAh, 3.6 V, about 25 Wh in total. |
-| Runtime on a full charge | To be measured. Target: at least 72 hours. |
+| Runtime on a full charge | To be measured. Designed for up to about 72 hours. |
 | Charging | USB-C, 5 V, up to 3 A |
 | Charge time | To be measured |
 | Recording starts | Only above 15% charge |

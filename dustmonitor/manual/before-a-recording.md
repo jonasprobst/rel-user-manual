@@ -34,9 +34,10 @@ DustMonitor also stops charging when its batteries are too warm or too cold, to 
 
 DustMonitor doesn't let you delete files over USB yet, so old recordings stay on the card until the maintainer clears it. Make sure they are safe on your computer.
 
-1. Connect DustMonitor to your computer with the USB-C cable.
-2. Open DustMonitor in your computer's file browser.
-3. If old recording folders are still on the card, check that they are on your computer. Copy them if not, as described in [After a recording](after-a-recording.md).
+1. Open the USB-C cover, and connect DustMonitor to your computer.
+2. Wait until the status light is blue.
+3. Open DustMonitor in your computer's file browser.
+4. If old recording folders are still on the card, check that they are on your computer. Copy them if not, as described in [After a recording](after-a-recording.md).
 
 **Result:** All recordings on the card are also on your computer.
 
@@ -44,7 +45,7 @@ DustMonitor doesn't let you delete files over USB yet, so old recordings stay on
 
 A one-minute recording shows that DustMonitor works before you take it to the horse.
 
-1. Unplug the USB cable. DustMonitor turns off.
+1. Eject DustMonitor in your computer's file browser, unplug the cable and close the USB-C cover. DustMonitor turns off.
 2. Hold the main button for 5–6 seconds to turn it on.
 3. Press the main button once, then again within 5 seconds, to start a recording.
 4. Wait until the status light is pink and DustMonitor beeps once, then wait one minute.

@@ -1,6 +1,6 @@
 # Overview
 
-DustMonitor measures the air the horse breathes: airborne dust, temperature and humidity. It is fixed to the left side of the halter. Study staff put on the halter, start and stop the recordings, and copy the data. A typical recording can run up to 72 hours.
+DustMonitor measures the air the horse breathes: airborne dust, temperature and humidity. It is fixed to the left side of the halter. Study staff put on the halter, start and stop the recordings, and copy the data. The battery is designed to last up to about 72 hours on a full charge.
 
 ## What's in the box
 

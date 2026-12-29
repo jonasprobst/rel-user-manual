@@ -11,14 +11,15 @@ Connecting the device to a computer doesn't set its clock. You need DeviceTool's
 - Check that your computer's date and time are correct.
 - Stop any recording, and close the device's window in your file browser.
 
-1. Connect the device to your computer with the USB-C cable.
-2. Open the `clock` folder and start the program:
+1. Open the device's USB-C cover, and connect it to your computer.
+2. Wait until the status light is blue.
+3. Open the `clock` folder and start the program:
    - Windows: open `detector-clock.exe`.
    - Linux: run `sh ./detector-clock.sh`.
-3. If two devices are connected, choose one from the list. Check its name on the **Selected** line.
-4. Type `SET` and press Enter.
-5. Wait for **PASS** and the clock difference.
-6. Press any key to close the program.
+4. If two devices are connected, choose one from the list. Check its name on the **Selected** line.
+5. Type `SET` and press Enter.
+6. Wait for **PASS** and the clock difference.
+7. Press any key to close the program.
 
 **Result:** The device clock is set to UTC. The device shows its files on the computer again.
 
@@ -26,14 +27,15 @@ Connecting the device to a computer doesn't set its clock. You need DeviceTool's
 
 Do this after a recording, before you set the clock again. The clock difference tells analysts how far the clock drifted.
 
-1. Connect the device to your computer with the USB-C cable.
-2. Open a command window in the `clock` folder:
+1. Open the device's USB-C cover, and connect it to your computer.
+2. Wait until the status light is blue.
+3. Open a command window in the `clock` folder:
    - Windows: click the folder's address bar, type `cmd` and press Enter.
    - Linux: open a terminal in the folder.
-3. Type the command and press Enter:
+4. Type the command and press Enter:
    - Windows: `detector-clock.exe --status`
    - Linux: `sh ./detector-clock.sh --status`
-4. Write down the line **Clock difference**, with the device ID and the date.
+5. Write down the line **Clock difference**, with the device ID and the date.
 
 **Result:** The program shows the clock difference in seconds. **PASS** means the difference is 3 seconds or less. **FAIL** means it is larger, or the clock is not set.
 
