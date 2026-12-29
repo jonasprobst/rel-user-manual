@@ -18,13 +18,13 @@ DustMonitor is fixed to the left side of the halter. Its air inlet, the round op
 
 ## Start a recording
 
-If DustMonitor is off, hold the button for 5–6 seconds, then release it. It is off after charging. The status light turns green.
+If DustMonitor is off, hold the main button for 5–6 seconds, then release it. It is off after charging. The status light turns green.
 
 If the status light flashes red briefly first, the device clock is not set. DustMonitor would still record, but with wrong dates and times. [Set the clock](../../devicetool/manual/set-the-clock.md) before you go on.
 
 To start the recording:
 
-1. Press the button once. The lights turn on.
+1. Press the main button once. The lights turn on.
 2. Press it again within 5 seconds.
 
 **Result:** The status light turns yellow while DustMonitor prepares the recording, then pink, and DustMonitor beeps once. Pink means it is recording.
@@ -33,7 +33,7 @@ After 5 seconds, the lights go out to save battery. The recording carries on.
 
 ## During the recording
 
-To see whether DustMonitor is still recording, press the button once. A pink status light means it is. A single press only shows the status, and never stops a recording.
+To see whether DustMonitor is still recording, press the main button once. A pink status light means it is. A single press only shows the status, and never stops a recording.
 
 DustMonitor beeps once an hour while it records. Stable staff and horse owners may want to know.
 
@@ -41,7 +41,7 @@ DustMonitor beeps once an hour while it records. Stable staff and horse owners m
 
 ## Stop a recording
 
-Stop the recording the same way you started it: press the button once, then again within 5 seconds. If the lights are still on from an earlier press, one press is enough.
+Stop the recording the same way you started it: press the main button once, then again within 5 seconds. If the lights are still on from an earlier press, one press is enough.
 
 The status light turns yellow while DustMonitor closes the recording, then green. The recording is now complete.
 

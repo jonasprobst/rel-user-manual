@@ -6,10 +6,10 @@ Find what you see in the left column. If nothing here helps, [get help](#get-hel
 
 | What you see | Likely cause | What to do |
 |---|---|---|
-| The lights stay off when you press the button. | CoughDetector is off, or the battery is empty. | Hold the button for 5–6 seconds. If nothing happens, [charge it](before-a-study.md#charge-coughdetector). If it still won't turn on, it is a [suspect device](care-and-maintenance.md#put-a-suspect-device-aside). |
-| CoughDetector doesn't respond. | It is stuck. | Hold the button for about 20 seconds, until it restarts. |
+| The lights stay off when you press the main button. | CoughDetector is off, or the battery is empty. | Hold the main button for 5–6 seconds. If nothing happens, [charge it](before-a-study.md#charge-coughdetector). If it still won't turn on, it is a [suspect device](care-and-maintenance.md#put-a-suspect-device-aside). |
+| CoughDetector doesn't respond. | It is stuck. | Hold the main button for about 20 seconds, until it restarts. |
 | The status light flashes red briefly after you turn CoughDetector on. | The clock is not set. | [Set the clock](../../devicetool/manual/set-the-clock.md). CoughDetector can still record, but its times are wrong. |
-| The status light is red while you hold the button. | A USB cable is connected. The button doesn't work with USB. | Unplug the USB cable. |
+| The status light is red while you hold the main button. | A USB cable is connected. The main button doesn't work with USB. | Unplug the USB cable. |
 | The status light stays red. | A fault. | Don't delete anything, and [get help](#get-help). |
 | CoughDetector doesn't start after you pressed the update button by accident. | It is waiting for a firmware update. | Follow the steps in [The update button](overview.md#the-update-button). |
 

@@ -73,4 +73,4 @@ The maintainer tells you when CoughDetector needs new firmware. Each firmware pa
 
 ## SD cards
 
-CoughDetector comes with an SD card inside, and only the maintainer opens the SD card cover. CoughDetector works only with the SD card it came with. Don't swap cards between devices.
+CoughDetector comes with an SD card inside, and only the maintainer takes it out. CoughDetector works only with the SD card it came with. Don't swap cards between devices.

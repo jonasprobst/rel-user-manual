@@ -45,10 +45,10 @@ A 72-hour recording needs about 27 GB. An SD card with no old recordings on it h
 A one-minute recording shows that CoughDetector works before you take it to the horse.
 
 1. Unplug the USB cable. CoughDetector turns off.
-2. Hold the button for 5–6 seconds to turn it on.
-3. Press the button once, then again within 5 seconds, to start a recording.
+2. Hold the main button for 5–6 seconds to turn it on.
+3. Press the main button once, then again within 5 seconds, to start a recording.
 4. Wait until the status light is pink, then wait one minute.
-5. Press the button once, then again within 5 seconds, to stop the recording.
+5. Press the main button once, then again within 5 seconds, to stop the recording.
 
 **Result:** The status light turns yellow while CoughDetector closes the recording, then green. A new recording folder is on the card.
 

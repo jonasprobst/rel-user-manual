@@ -54,7 +54,7 @@ Use the words the reader sees and says: the label on the device or screen, other
 |---|---|
 | CoughDetector, DustMonitor, DeviceTool | Coughy, Dusty, detector, Connect-Tool, clock tool |
 | device (for both) | recorder, unit, board |
-| button | ON button, main button |
+| main button | button (alone), ON button, control button |
 | update button (inside the small hole next to USB-C) | BOOT button, BOOT hole, reset hole |
 | status light, battery lights | status LED, battery LEDs, battery bar |
 | SD card, or card ("microSD" only in specifications) | SD-card, sd card, memory card |

@@ -45,10 +45,10 @@ DustMonitor doesn't let you delete files over USB yet, so old recordings stay on
 A one-minute recording shows that DustMonitor works before you take it to the horse.
 
 1. Unplug the USB cable. DustMonitor turns off.
-2. Hold the button for 5–6 seconds to turn it on.
-3. Press the button once, then again within 5 seconds, to start a recording.
+2. Hold the main button for 5–6 seconds to turn it on.
+3. Press the main button once, then again within 5 seconds, to start a recording.
 4. Wait until the status light is pink and DustMonitor beeps once, then wait one minute.
-5. Press the button once, then again within 5 seconds, to stop the recording.
+5. Press the main button once, then again within 5 seconds, to stop the recording.
 
 **Result:** The status light turns yellow while DustMonitor closes the recording, then green. A new recording folder is on the card.
 
