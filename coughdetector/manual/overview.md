@@ -1,8 +1,6 @@
 # Overview
 
-CoughDetector records sound and movement to detect coughing in horses. It sits on a collar around the horse's neck, over the trachea. Study staff fit it, start and stop the recordings, and copy the data. A typical recording runs for 72 hours.
-
-CoughDetector works on its own. In the current study, it is used together with a DustMonitor on the same horse.
+CoughDetector records sound and movement to detect coughing in horses. It sits on a collar around the horse's neck, over the trachea. Study staff fit it, start and stop the recordings, and copy the data. A typical recording can run up to 72 hours.
 
 ## What's in the box
 
@@ -13,7 +11,7 @@ CoughDetector works on its own. In the current study, it is used together with a
 
 ## The device
 
-![The parts of CoughDetector, seen from the top and from the front](../images/CoughDetector-UI.png){width=100%}
+![CoughDetector, seen from the top and from the front](../images/CoughDetector-UI.png){width=100%}
 
 | Part | Where | What it is for |
 |---|---|---|
@@ -36,7 +34,7 @@ The main button does everything:
 | Turn CoughDetector on | Hold the main button for 5–6 seconds, then release it. |
 | See the status and battery level | Press the main button once. The lights stay on for 5 seconds. |
 | Start or stop a recording | Press once, then again within 5 seconds. If the lights are already on, one press is enough. |
-| Turn CoughDetector off | Hold the main button for at least 1 second, then release it. A running recording is closed first. |
+| Turn CoughDetector off | Hold the main button for 5–6 seconds, then release it. A running recording is closed first. |
 | Restart it when it doesn't respond | Hold the main button for about 20 seconds, until it restarts. Then release it. |
 
 On battery, the lights go out after 5 seconds to save power. Whatever CoughDetector is doing carries on.
@@ -66,7 +64,7 @@ While CoughDetector charges, the battery lights show the progress instead. [Char
 
 ## The update button
 
-The update button (BOOT on screen) is in the small hole next to the USB-C port, under the USB-C cover. You press it with a pin, and only to [update the firmware](../../devicetool/manual/update-firmware.md).
+The update button is in the small hole next to the USB-C port, under the USB-C cover. You press it with a pin, and only to [update the firmware](../../devicetool/manual/update-firmware.md).
 
 If you press it by accident, CoughDetector waits for a firmware update and doesn't respond. To get it back:
 
