@@ -1,7 +1,8 @@
 name: Release
 
-# A maintainer pushes a v* tag; this builds the PDFs and the website,
-# attaches them to a GitHub Release and publishes the website on GitHub Pages.
+# A maintainer pushes a v* tag; this builds the PDFs, the SD card Quick Starts
+# and the website, attaches them to a GitHub Release and publishes the website
+# on GitHub Pages.
 on:
   push:
     tags: ["v*"]
@@ -28,7 +29,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "${GITHUB_REF_NAME}" build/pdf/*.pdf build/*.zip \
+          gh release create "${GITHUB_REF_NAME}" build/pdf/*.pdf build/card/*.md build/*.zip \
             --title "${GITHUB_REF_NAME}" --generate-notes --verify-tag
       - uses: actions/upload-pages-artifact@v5
         with:

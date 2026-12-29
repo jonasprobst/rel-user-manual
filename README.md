@@ -18,6 +18,7 @@ Each one has a Quick Start, a User Manual and, for the devices, a Data & Log Ref
 
 - **Online:** <https://jonasprobst.github.io/rel-user-manual/> shows the latest release.
 - **PDF:** every [release](https://github.com/jonasprobst/rel-user-manual/releases) has a PDF of each document and a zipped copy of the website for offline use.
+- **SD card:** each release also has the device Quick Starts as Markdown files, to copy onto the SD card next to the PDF and read in any text editor.
 
 Each release names the firmware and DeviceTool versions it matches.
 

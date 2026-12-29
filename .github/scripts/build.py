@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the PDFs and the website from the Markdown files.
+"""Build the PDFs, the SD card Quick Starts and the website from the Markdown files.
 
 CI runs this. Writers don't need to. Needs pandoc and, for PDFs, XeLaTeX.
 
@@ -7,6 +7,7 @@ CI runs this. Writers don't need to. Needs pandoc and, for PDFs, XeLaTeX.
 
 With neither --pdf nor --html, builds both. Output goes to build/:
     build/pdf/<folder>-<document>.pdf
+    build/card/<folder>-quick-start.md   device Quick Starts for the SD card, built with the PDFs
     build/site/...           one HTML page per Markdown file, index.html at the top
 
 Each folder's README.md sets the manual's chapter order: the numbered list of
@@ -31,6 +32,8 @@ COVER_IMAGES = {
     "coughdetector": "CoughDetector-3D.png",
     "dustmonitor": "DustMonitor-3D-back.png",
 }
+# Device folders whose Quick Start also goes on the SD card, as Markdown.
+CARD_FOLDERS = ["coughdetector", "dustmonitor"]
 LINK = re.compile(r'(!?)\[([^\]]*)\]\(([^)\s]+)((?:\s+"[^"]*")?)\)')
 SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:", re.I)
 
@@ -101,7 +104,7 @@ def repo_link(full, frag):
     return f"{REPO_URL}{kind}/main/{full}{'#' + frag if frag else ''}"
 
 
-def rewrite_for_pdf(rel, text, in_doc):
+def rewrite_for_pdf(rel, text, in_doc, heading_id=True):
     """Make links and images work once chapters from several folders are joined."""
     here = posixpath.dirname(rel)
 
@@ -122,6 +125,8 @@ def rewrite_for_pdf(rel, text, in_doc):
         return f"[{label}]({SITE_URL}{full}{'#' + frag if frag else ''})"
 
     text = LINK.sub(fix, text)
+    if not heading_id:
+        return text
     # Give each chapter's first heading a fixed id, so links to the file land there.
     return re.sub(r"^(# [^\n{]+?)[ \t]*$", rf"\1 {{#{anchor(rel)}}}", text, count=1, flags=re.M)
 
@@ -179,6 +184,9 @@ def build_pdfs(out, version):
             parts = []
             for rel in chapters:
                 parts.append(rewrite_for_pdf(rel, read(rel), in_doc))
+            if not numbered:
+                # The title block already shows the file's first heading.
+                parts[0] = re.sub(r"\A\s*# [^\n]*\n+", "", parts[0])
             src = os.path.join(tmp, name + ".md")
             with open(src, "w", encoding="utf-8") as f:
                 f.write("\n\n".join(parts))
@@ -196,6 +204,25 @@ def build_pdfs(out, version):
                     args += ["--include-in-header", cover]
             print("pdf ", name)
             pandoc(args)
+
+
+def build_card(out, version):
+    """Write each device Quick Start as Markdown for the SD card, to read in a text
+    editor: no pictures, links as numbered references to the website, wrapped tables."""
+    os.makedirs(out, exist_ok=True)
+    picture = re.compile(r"^!\[[^\]]*\]\([^)]*\)(?:\{[^}]*\})?[ \t]*\n+", re.M)
+    with tempfile.TemporaryDirectory() as tmp:
+        for folder in CARD_FOLDERS:
+            rel = f"{folder}/quick-start.md"
+            text = rewrite_for_pdf(rel, picture.sub("", read(rel)), {rel}, heading_id=False)
+            text = re.sub(r"^(# .+\n)", rf"\1\nVersion {version}\n", text, count=1, flags=re.M)
+            src = os.path.join(tmp, "card.md")
+            with open(src, "w", encoding="utf-8") as f:
+                f.write(text)
+            print("card", rel)
+            pandoc([src, "-f", "markdown-smart", "-o", os.path.join(out, f"{folder}-quick-start.md"),
+                    "-t", "markdown-smart-header_attributes-pipe_tables-simple_tables-multiline_tables",
+                    "--reference-links", "--columns=72", "--markdown-headings=setext"])
 
 
 def site_files():
@@ -263,6 +290,7 @@ def main():
     both = not (a.pdf or a.html)
     if a.pdf or both:
         build_pdfs(os.path.join(a.out, "pdf"), a.version)
+        build_card(os.path.join(a.out, "card"), a.version)
     if a.html or both:
         build_site(os.path.join(a.out, "site"), a.version)
         pdf_dir = os.path.join(a.out, "pdf")
